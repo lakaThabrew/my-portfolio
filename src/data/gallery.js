@@ -48,6 +48,20 @@ export const galleryImages = [
     { id: 145, src: "/assets/Gallery/Landscape/WhatsApp Image 2026-09-05 at 11.48.35 PM.jpeg", type: "landscape", alt: "Gallery Image" },
     { id: 146, src: "/assets/Gallery/Landscape/WhatsApp Image 2026-09-05 at 11.48.36 PM (1).jpeg", type: "landscape", alt: "Gallery Image" },
     { id: 147, src: "/assets/Gallery/Landscape/WhatsApp Image 2026-09-05 at 11.48.37 PM.jpeg", type: "landscape", alt: "Gallery Image" },
+    { id: 148, src: "/assets/Gallery/Landscape/DSC02555.jpg", type: "landscape", alt: "Gallery Image" },
+    { id: 149, src: "/assets/Gallery/Landscape/DSC02560.jpg", type: "landscape", alt: "Gallery Image" },
+    { id: 150, src: "/assets/Gallery/Landscape/nr (42).jpg", type: "landscape", alt: "Gallery Image" },
+    { id: 151, src: "/assets/Gallery/Landscape/nr (67).jpg", type: "landscape", alt: "Gallery Image" },
+    { id: 152, src: "/assets/Gallery/Landscape/nr (171).jpg", type: "landscape", alt: "Gallery Image" },
+    { id: 153, src: "/assets/Gallery/Landscape/nr (210).jpg", type: "landscape", alt: "Gallery Image" },
+    { id: 154, src: "/assets/Gallery/Landscape/nr (219).jpg", type: "landscape", alt: "Gallery Image" },
+    { id: 155, src: "/assets/Gallery/Landscape/nr1 (614 of 741).jpg", type: "landscape", alt: "Gallery Image" },
+    { id: 156, src: "/assets/Gallery/Landscape/WhatsApp Image 2026-11-01 at 8.32.31 AM.jpeg", type: "landscape", alt: "Gallery Image" },
+    { id: 157, src: "/assets/Gallery/Landscape/WhatsApp Image 2026-11-01 at 8.32.32 AM.jpeg", type: "landscape", alt: "Gallery Image" },
+    { id: 158, src: "/assets/Gallery/Landscape/WhatsApp Image 2026-11-01 at 8.32.32 AM (1).jpeg", type: "landscape", alt: "Gallery Image" },
+    { id: 159, src: "/assets/Gallery/Landscape/WhatsApp Image 2026-11-01 at 8.32.32 AM (2).jpeg", type: "landscape", alt: "Gallery Image" },
+    { id: 160, src: "/assets/Gallery/Landscape/WhatsApp Image 2026-11-01 at 8.32.33 AM (1).jpeg", type: "landscape", alt: "Gallery Image" },
+    { id: 161, src: "/assets/Gallery/Landscape/WhatsApp Image 2026-11-01 at 8.32.33 AM (2).jpeg", type: "landscape", alt: "Gallery Image" },
 
     // Portrait Images
     { id: 201, src: "/assets/Gallery/portrait/WhatsApp Image 2025-10-22 at 18.52.51_7df4e4fc.jpg", type: "portrait", alt: "Gallery Image" },
@@ -62,5 +76,7 @@ export const galleryImages = [
     { id: 210, src: "/assets/Gallery/portrait/WhatsApp Image 2026-06-12 at 10.33.21 PM (1).jpeg", type: "portrait", alt: "Gallery Image" },
     { id: 211, src: "/assets/Gallery/portrait/WhatsApp Image 2026-06-12 at 10.33.21 PM (2).jpeg", type: "portrait", alt: "Gallery Image" },
     { id: 212, src: "/assets/Gallery/portrait/WhatsApp Image 2026-06-12 at 10.33.21 PM.jpeg", type: "portrait", alt: "Gallery Image" },
-    { id: 213, src: "/assets/Gallery/portrait/WhatsApp Image 2026-08-08 at 12.11.12 AM (1).jpeg", type: "portrait", alt: "Gallery Image" }
+    { id: 213, src: "/assets/Gallery/portrait/WhatsApp Image 2026-08-08 at 12.11.12 AM (1).jpeg", type: "portrait", alt: "Gallery Image" },
+    { id: 214, src: "/assets/Gallery/portrait/nr (234).jpg", type: "portrait", alt: "Gallery Image" },
+    { id: 215, src: "/assets/Gallery/portrait/WhatsApp Image 2026-11-01 at 8.32.33 AM.jpeg", type: "portrait", alt: "Gallery Image" }
 ].sort(() => Math.random() - 0.5); // Randomize order for a dynamic feel
