@@ -1,51 +1,59 @@
 export const experiences = [
     {
+        title: "Information Security Engineer(Traniee)",
+        company: "TechCERT - Internship",
+        logo: "/assets/Logoes/Techcert.jpg",
+        period: "2026 Nov - Present",
+        location: "Kohuwala, Dehiwala, Sri Lanka",
+        description: "Involved in the daily operations of the Cyber Security Operations Center (CSOC), under the supervision of the CSOC Manager. Responsibilities include monitoring security events, triaging alerts, and maintaining incident response workflows.",
+    },
+    {
         title: "Webmaster",
-        company: "IEEE CIS Student Chapter Socity of University of Moratuwa",
+        company: "IEEE CIS Student Branch Chapter, University of Moratuwa",
         logo: "/assets/Logoes/CIS.png",
-        period: "2026 Mar - Present",
+        period: "2026 Mar - 2026 Nov",
         location: "Moratuwa, Sri Lanka",
-        description: "The webmaster is responsible for maintaining and updating the chapter's website, ensuring that it is user-friendly, visually appealing, and up-to-date with the latest information about the chapter's activities and events. This role involves designing and implementing web pages, managing content, and ensuring that the website is accessible to all users.",
+        description: "Maintain and evolve the chapter web presence, including content structure, updates, and usability improvements. Support event visibility through coordinated technical and visual web deliverables.",
     },
     {
         title: "Public Relations Committee Member",
-        company: "CSE Student Socity of University of Moratuwa",
+        company: "CSE Student Society, University of Moratuwa",
         logo: "/assets/Logoes/csess.jpg",
-        period: "2025 Nov - Present",
+        period: "2025 Nov - 2026 Jul",
         location: "Moratuwa, Sri Lanka",
-        description: "a member of an excellent team in creatng elegant, scalable grpahic Designs.",
+        description: "Contribute to branding, design communication, and campaign collateral for society initiatives.",
     },
     {
         title: "PR Team Member",
         company: "Rotaract Club of University of Moratuwa",
         logo: "/assets/Logoes/Rota.jpg",
-        period: "2025 Aug - Present",
+        period: "2025 Aug - 2026 Jul",
         location: "Moratuwa, Sri Lanka",
-        description: "a member of an excellent team in creatng elegant, scalable grpahic Designs.",
+        description: "Support publicity and creative communication for student and community-focused activities.",
     },
     {
         title: "Member of Marketing Pillar",
-        company: "IESL Student Chapter UOM",
+        company: "IESL Student Chapter, University of Moratuwa",
         logo: "/assets/Logoes/iesl.jpg",
-        period: "2025 Sep - Present",
+        period: "2025 Sep - 2026 Nov",
         location: "Moratuwa, Sri Lanka",
-        description: "a member of an excellent team in creatng elegant, scalable grpahic Designs.",
+        description: "Contribute to promotional design, marketing campaigns, and student outreach for engineering society initiatives.",
     },
     {
         title: "Member",
         company: "Maths Society, University of Moratuwa",
         logo: "/assets/Logoes/maths.png",
-        period: "2024- Present",
+        period: "2024 - Present",
         location: "Moratuwa, Sri Lanka",
-        description: "",
+        description: "Active member contributing to mathematical problem-solving sessions, workshops, and society community events.",
     },
     {
         title: "Member",
         company: "General Knowledge Society, Dharmasoka College, Ambalangoda, Sri Lanka",
         logo: "/assets/Logoes/school.jpeg",
-        period: "2018- 2021",
+        period: "2018 - 2021",
         location: "Ambalangoda, Sri Lanka",
-        description: "",
+        description: "Active member representing the school in inter-school quiz competitions and general knowledge activities.",
     }
 ];
 
@@ -196,6 +204,34 @@ export const achievements = [
         logo: "/assets/Logoes/CS-kelaniya.jpg"
     },
     {
+        title: "Finalist - ICPC Sri Lanka 26/27",
+        organizer: "ICPC Sri Lanka",
+        date: "2026",
+        category: "Coding Competition",
+        logo: "/assets/Logoes/ICPC.png"
+    },
+    {
+        title: "Finalist - J'puraXtreme 3.0",
+        organizer: "IEEE CS SB of University of J'pura",
+        date: "2026",
+        category: "Coding Competition",
+        logo: "/assets/Logoes/Jpuraxtreme.jpg"
+    },
+    {
+        title: "Finalist - CodeRally VII",
+        organizer: "IEEE CS SB of IIT University",
+        date: "2026",
+        category: "Coding Competition",
+        logo: "/assets/Logoes/coderally.jpg"
+    },
+    {
+        title: "Finalist - SliitXtreme",
+        organizer: "IEEE SB of SLIIT",
+        date: "2026",
+        category: "Coding Competition",
+        logo: "/assets/Logoes/SLiitXtreme.jpg"
+    },
+    {
         title: "Finalist - Codemania 6.0",
         organizer: "IEEE CS of SLTC",
         date: "2026",
@@ -243,7 +279,32 @@ export const achievements = [
         date: "2026",
         category: "Hackathon",
         logo: "/assets/Logoes/BITSA.jpg"
+    },
+    {
+        title: "Dean's List Honoree (Semesters 1, 2 & 4)",
+        organizer: "University of Moratuwa",
+        date: "2024 - 2026",
+        category: "Academic",
+        logo: "/assets/Logoes/cse_logo.png"
+    },
+    {
+        title: "Mahapola Higher Education Scholarship",
+        organizer: "Government of Sri Lanka",
+        date: "2022 - Present",
+        category: "Scholarship",
+        logo: "/assets/Logoes/school.jpeg"
     }
 ];
 
-export const publications = [];
+export const publications = [
+    {
+        title: "Discriminative Nearest Neighbor Classification on MNIST: Enhancing the SVM–KNN Hybrid with Feature Engineering and Ensemble Learning",
+        authors: "D. C. L. Thabrew",
+        conference: "2026 IEEE International Conference on Future Machine Learning and Data Science (FMLDS 2026)",
+        location: "Kobe, Japan",
+        date: "2026",
+        status: "Accepted",
+        link: "https://linkedin.com/in/lakmana-thabrew",
+        logo: "/assets/Logoes/l3.png"
+    }
+];

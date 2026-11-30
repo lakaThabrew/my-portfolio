@@ -3,8 +3,8 @@ export const personalInfo = {
     title_1: "Undergraduate Student",
     title_2: "Computer Science and Engineering",
     title_3: "University of Moratuwa, Sri Lanka",
-    subtitle_1: "Programmer | Grapic Designer | Web Developer | Kaggle Competitor",
-    subtitle_2: "Mobile App Dev | Entrepreneur | AI Enthusiast | Content Creator",
+    subtitle_1: "AI Systems | Machine Learning | Full-Stack Engineering",
+    subtitle_2: "Graphic Designer | Mobile App Dev | Kaggle Competitor",
     email: "lakmanathabrew123@gmail.com",
     phone: "0713278691",
     whatsApp: "https://wa.me/94713278691",
@@ -13,6 +13,6 @@ export const personalInfo = {
     instagram: "https://www.instagram.com/chulanka_lakmanath/",
     github: "https://github.com/lakaThabrew",
     linkedin: "https://linkedin.com/in/lakmana-thabrew",
-    website: "https://lakaThabrew.dev",
-    bio: "Computer Science Engineering undergraduate passionate about web development, AI, and data science, with strong programming skills and a drive to create impactful, innovative solutions while continuously learning emerging technologies."
+    website: "https://lakathabrew.dev",
+    bio: "Computer Science & Engineering undergraduate at the University of Moratuwa (GPA: 3.83/4.0), focused on AI systems, machine learning, and full-stack engineering. Built and shipped projects across cloud-native systems, data-intensive platforms, and AI-powered products using Python, TypeScript, React, Node.js, FastAPI, and PostgreSQL/MongoDB. Active IEEE and student-society contributor with leadership in technical events, design operations, and community initiatives."
 };

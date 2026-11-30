@@ -1,22 +1,22 @@
 export const education = [
     {
-        degree: "Bachelor of Science Engineering(Hons)",
+        degree: "Bachelor of Science Engineering (Hons)",
         institution: "University of Moratuwa, Sri Lanka",
         period: "2022 - present",
         gpa: "3.83/4.0",
         specialization: "Computer Science & Engineering"
     },
     {
-        degree: "IDET Certified:Modern AI ML/DL Diplomatic Masterclass ",
+        degree: "IDET Certified: Modern AI ML/DL Diplomatic Masterclass",
         institution: "Institute of Digital Engineering Technology (IDET)",
-        period: "2025 - present",
+        period: "Feb 2026 - Aug 2026",
         gpa: "",
-        specialization: ""
+        specialization: "Supervised and unsupervised, CNNs, NLP, LLMs & SLLMs, Prompt Engineering, Model Optimization & Hyperparameter tuning RAG, and Docker, containerization"
     },
     {
         degree: "IDET Certified: Mobile Application Development Diplomatic Masterclass",
         institution: "Institute of Digital Engineering Technology (IDET)",
-        period: "2025 - present",
+        period: "Feb 2026 - present",
         gpa: "",
         specialization: ""
     },
@@ -107,6 +107,22 @@ const certificationsRaw = [
         date: "2025",
         logo: "/assets/Logoes/hackerrank-logo.jpg",
         credentialId: "2cada0a0c6e9",
+        category: "Software Engineering & Programming"
+    },
+    {
+        name: "SQL(intermediate)",
+        issuer: "HackerRank",
+        date: "2025",
+        logo: "/assets/Logoes/hackerrank-logo.jpg",
+        credentialId: "6245ebaf55da",
+        category: "Software Engineering & Programming"
+    },
+        {
+        name: "SQL(basic)",
+        issuer: "HackerRank",
+        date: "2025",
+        logo: "/assets/Logoes/hackerrank-logo.jpg",
+        credentialId: "17768715f8b4",
         category: "Software Engineering & Programming"
     },
     {
@@ -222,6 +238,14 @@ const certificationsRaw = [
         category: "Cloud & Infrastructure"
     },
     {
+        name: "Crash Course: AI - powered DevOps",
+        issuer: "KodeKloud",
+        logo: "/assets/Logoes/kodekloud.jpg",
+        date: "2026 Sep",
+        credentialId: "fe1bddc4-c26d-46fe-864b-21cb72c60130",
+        category: "DevOAIps & Automation"
+    },
+    {
         name: "Crash Course: MCP For Beginners",
         issuer: "KodeKloud",
         logo: "/assets/Logoes/kodekloud.jpg",
@@ -332,7 +356,8 @@ const certificationCategoryPriority = {
     "Cybersecurity & Networking": 2,
     "Artificial Intelligence & Machine Learning": 3,
     "Software Engineering & Programming": 4,
-    "Professional Development & Workshops": 5
+    "Professional Development & Workshops": 5,
+    "DevOAIps & Automation":6
 };
 
 const certificationPriority = {
