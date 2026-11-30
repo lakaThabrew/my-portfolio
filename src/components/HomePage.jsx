@@ -234,9 +234,9 @@ const HomePage = ({ personalInfo, setCurrentPage, handleDownloadCV, handleViewCV
             className="text-base sm:text-lg lg:text-xl font-light max-w-xl
               text-gray-700 dark:text-gray-300"
           >
-            <span className="font-semibold text-brand-primary">Full Stack Developer</span>
+            <span className="font-semibold text-brand-primary">Information Security Engineer(Traniee)</span>
             {" & "}
-            <span className="font-semibold text-brand-secondary">UI/UX Designer</span>
+            <span className="font-semibold text-brand-secondary">Full Stack Developer & UI/UX Designer</span>
             {" — crafting digital experiences that blend "}
             <span className="italic text-gray-900 dark:text-white">beauty</span>
             {" with "}
