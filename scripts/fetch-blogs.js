@@ -38,14 +38,35 @@ function extractThumbnail(content = "") {
   return match ? match[1] : "";
 }
 
+function getPostKey(post) {
+  if (post.guid) return post.guid.trim();
+  if (post.link) return post.link.split("?")[0].trim();
+  return (post.title || "").trim();
+}
+
+function loadExistingBlogs(filePath) {
+  if (!fs.existsSync(filePath)) {
+    return [];
+  }
+
+  try {
+    const raw = fs.readFileSync(filePath, "utf8");
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed : [];
+  } catch (error) {
+    console.warn("Warning: Could not parse existing blogs.json, starting fresh.", error.message);
+    return [];
+  }
+}
+
 async function fetchBlogs() {
   try {
-    console.log(`Fetching latest Medium blogs...`);
+    console.log("Fetching latest Medium blogs...");
 
     const feed = await parser.parseURL(rssUrl);
 
-    const blogs = feed.items.map((item) => ({
-      title: item.title || "",
+    const fetchedBlogs = feed.items.map((item) => ({
+      title: (item.title || "").trim(),
       link: item.link || "",
       pubDate: item.pubDate || "",
       author: item.creator || mediumUsername,
@@ -57,9 +78,38 @@ async function fetchBlogs() {
       ),
     }));
 
+    const existingBlogs = loadExistingBlogs(outputPath);
+
+    // Merge existing and fetched blogs by unique key so older posts
+    // that fall off Medium's 10-item RSS limit are preserved.
+    const blogMap = new Map();
+
+    for (const post of existingBlogs) {
+      const key = getPostKey(post);
+      if (key) {
+        blogMap.set(key, post);
+      }
+    }
+
+    for (const post of fetchedBlogs) {
+      const key = getPostKey(post);
+      if (key) {
+        const prev = blogMap.get(key);
+        blogMap.set(key, {
+          ...prev,
+          ...post,
+          thumbnail: post.thumbnail || (prev && prev.thumbnail) || "",
+        });
+      }
+    }
+
+    const mergedBlogs = Array.from(blogMap.values()).sort(
+      (a, b) => new Date(b.pubDate) - new Date(a.pubDate)
+    );
+
     ensureDirExists(outputPath);
 
-    const newContent = JSON.stringify(blogs, null, 2);
+    const newContent = JSON.stringify(mergedBlogs, null, 2);
 
     let oldContent = "";
 
@@ -68,14 +118,14 @@ async function fetchBlogs() {
     }
 
     if (oldContent === newContent) {
-      console.log("No new blogs found.");
+      console.log(`No changes detected. Total posts: ${mergedBlogs.length}`);
       return;
     }
 
     fs.writeFileSync(outputPath, newContent);
 
     console.log(
-      `Updated blogs.json with ${blogs.length} posts`
+      `Updated blogs.json with ${mergedBlogs.length} total posts (${fetchedBlogs.length} from RSS feed)`
     );
   } catch (error) {
     console.error(error);
