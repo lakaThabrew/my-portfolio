@@ -10,7 +10,7 @@ const BlogPage = () => {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
-      transition: { staggerChildren: 0.15 },
+      transition: { staggerChildren: 0.08 },
     },
   };
 
@@ -68,20 +68,22 @@ const BlogPage = () => {
           </div>
         ) : (
           <motion.div
-            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8"
+            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
             variants={containerVariants}
             initial="hidden"
             animate="visible"
           >
             {posts.map((post, index) => (
               <motion.div
-                key={index}
+                key={post.guid || index}
                 variants={itemVariants}
                 className="group flex flex-col bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 dark:border-gray-700"
               >
-                <div className="relative h-48 sm:h-56 overflow-hidden">
+                <div className="relative h-48 sm:h-52 overflow-hidden">
                   <div className="absolute inset-0 bg-brand-dark/10 group-hover:bg-transparent transition-colors duration-500 z-10"></div>
                   <img
+                    loading="lazy"
+                    decoding="async"
                     src={post.thumbnail || extractImage(post.content) || extractImage(post.description) || 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=2070&auto=format&fit=crop'}
                     alt={post.title}
                     className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
@@ -94,7 +96,7 @@ const BlogPage = () => {
                 </div>
 
                 <div className="p-6 flex flex-col flex-grow">
-                  <h2 className="text-xl sm:text-2xl font-bold text-gray-900 dark:text-white mb-3 line-clamp-2 title-font hover:text-brand-primary transition-colors">
+                  <h2 className="text-xl font-bold text-gray-900 dark:text-white mb-3 line-clamp-2 title-font hover:text-brand-primary transition-colors">
                     {post.title}
                   </h2>
                   
