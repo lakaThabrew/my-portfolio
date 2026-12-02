@@ -14,7 +14,7 @@ const DesignPage = ({
     visible: {
       opacity: 1,
       transition: {
-        staggerChildren: 0.1
+        staggerChildren: 0.05
       }
     }
   };
@@ -48,7 +48,7 @@ const DesignPage = ({
 
         {/* Design Grid */}
         <motion.div
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8"
+          className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6"
           variants={containerVariants}
           initial="hidden"
           animate="visible"
@@ -97,21 +97,21 @@ const DesignPage = ({
                 </div>
               </div>
 
-              <div className="p-6 flex flex-col flex-1">
-                <div className="flex items-start justify-between gap-4 mb-2">
-                  <h3 className="text-lg font-bold text-gray-900 dark:text-white group-hover:text-brand-primary dark:group-hover:text-brand-accent transition-colors line-clamp-1">
+              <div className="p-5 flex flex-col flex-1">
+                <div className="flex items-start justify-between gap-2 mb-2">
+                  <h3 className="text-base font-bold text-gray-900 dark:text-white group-hover:text-brand-primary dark:group-hover:text-brand-accent transition-colors line-clamp-1">
                     {design.title}
                   </h3>
-                  <span className="text-xs font-mono text-gray-400 dark:text-gray-500 whitespace-nowrap mt-1">
+                  <span className="text-xs font-mono text-gray-400 dark:text-gray-500 whitespace-nowrap mt-0.5">
                     {design.year}
                   </span>
                 </div>
 
-                <p className="text-brand-primary dark:text-brand-secondary text-sm font-semibold mb-3">
+                <p className="text-brand-primary dark:text-brand-secondary text-xs font-semibold mb-2">
                   {design.client}
                 </p>
 
-                <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed line-clamp-3 mb-4 flex-1">
+                <p className="text-gray-600 dark:text-gray-300 text-xs leading-relaxed line-clamp-3 mb-4 flex-1">
                   {design.description}
                 </p>
 

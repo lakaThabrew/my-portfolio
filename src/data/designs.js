@@ -422,5 +422,135 @@ export const graphicDesigns = [
         tools: ["Canva"],
         year: "2026",
         type: "image"
+    },
+    {
+        id: 40,
+        title: "2 more Events Design",
+        client: "PhysicsAI 1.0",
+        description: "A creative event design",
+        image: "/assets/Designs/20.png",
+        tools: ["Canva"],
+        year: "2026",
+        type: "image"
+    },
+    {
+        id: 41,
+        title:" Mora ForeSight 4.0",
+        client: "Mora ForeSight 4.0",
+        description: "A creative event design",
+        image: "/assets/Designs/Artboard 11.jpg",
+        tools: ["Adobe Photoshop"],
+        year: "2026",
+        type: "image"
+    },
+    {
+        id: 42,
+        title: "Event Design",
+        client: "Mora Foresight 4.0",
+        description: "A creative event design",
+        image: "/assets/Designs/Artboard 2-2 (2).jpg",
+        tools:["adobe Photoshop"],
+        year: "2026",
+        type: "image"
+    },
+    {
+        id: 43,
+        title: "Event Design",
+        client: "Mora Foresight 4.0",
+        description: "A creative event design",
+        image: "/assets/Designs/Artboard 2.jpg",
+        tools: ["Adobe Photoshop"],
+        year: "2026",
+        type: "image"
+    },
+    {
+        id: 44,
+        title: "Day 03 Event Poster",
+        client: "Mora Foresight 4.0",
+        description: "An event poster for day three",
+        image: "/assets/Designs/Day 03.png",
+        tools: ["Canva"],
+        year: "2026",
+        type: "image"
+    },
+    {
+        id: 45,
+        title: "MERCon 2026 Keynote",
+        client: "MERCon 2026",
+        description: "A keynote announcement video for MERCon 2026",
+        image: "/assets/Designs/Keynote MERCon 2026 (6).mp4",
+        tools: ["Canva", "CapCut"],
+        year: "2026",
+        type: "video"
+    },
+    {
+        id: 46,
+        title: "MERCon 2026 Keynote 2",
+        client: "MERCon 2026",
+        description: "A keynote announcement video for MERCon 2026",
+        image: "/assets/Designs/Keynote MERCon 2026 (9).mp4",
+        tools: ["Canva", "CapCut"],
+        year: "2026",
+        type: "video"
+    },
+    {
+        id: 47,
+        title: "Event Design",
+        client: "Mora Foresight 4.0",
+        description: "A creative event design",
+        image: "/assets/Designs/LEFT ALIGN.jpg",
+        tools: ["Adobe Photoshop"],
+        year: "2026",
+        type: "image"
+    },
+    {
+        id: 48,
+        title: "MERCon 2026 Poster",
+        client: "MERCon 2026",
+        description: "A promotional poster for MERCon 2026",
+        image: "/assets/Designs/Mercon (6).png",
+        tools: ["Canva"],
+        year: "2026",
+        type: "image"
+    },
+    {
+        id: 49,
+        title: "PhysicsAI 1.0 Poster",
+        client: "PhysicsAI 1.0",
+        description: "A promotional poster for PhysicsAI 1.0",
+        image: "/assets/Designs/PhysicsAI 1.0 (13).png",
+        tools: ["Canva"],
+        year: "2026",
+        type: "image"
+    },
+    {
+        id: 50,
+        title: "Event Design",
+        client: "PhysicsAi 1.0",
+        description: "A creative event design",
+        image: "/assets/Designs/WhatsApp Image 2026-07-10 at 7.56.06 PM.jpeg",
+        tools: ["Canva"],
+        year: "2026",
+        type: "image"
+    },
+    {
+        id: 51,
+        title: "24 batch recruitment",
+        client: "IESL Moratuwa",
+        description: "A creative event design",
+        image: "/assets/Designs/WhatsApp Image 2026-08-12 at 7.05.40 PM.jpeg",
+        tools: ["Canva"],
+        year: "2026",
+        type: "image"
+    },
+    {
+        id: 52,
+        title: "Mind Models Coming soon",
+        client: "IEEE CIS MindModels",
+        description: "A creative event design",
+        image: "/assets/Designs/WhatsApp Image 2026-08-31 at 12.13.22 PM.jpeg",
+        tools: ["Canva"],
+        year: "2026",
+        type: "image"
     }
 ];
