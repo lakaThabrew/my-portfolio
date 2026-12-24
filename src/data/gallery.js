@@ -65,6 +65,8 @@ export const galleryImages = [
     { id: 162, src: "/assets/Gallery/Landscape/WhatsApp Image 2026-12-24 at 12.17.40 PM.jpeg", type: "landscape", alt: "Gallery Image" },
     { id: 163, src: "/assets/Gallery/Landscape/WhatsApp Image 2026-12-24 at 12.17.41 PM.jpeg", type: "landscape", alt: "Gallery Image" },
     { id: 164, src: "/assets/Gallery/Landscape/WhatsApp Image 2026-12-24 at 12.17.49 PM.jpeg", type: "landscape", alt: "Gallery Image" },
+    { id: 165, src: "/assets/Gallery/Landscape/WhatsApp Image 2026-12-24 at 5.45.24 PM.jpeg", type: "landscape", alt: "Gallery Image" },
+    { id: 166, src: "/assets/Gallery/Landscape/WhatsApp Image 2026-12-24 at 5.45.24 PM (1).jpeg", type: "landscape", alt: "Gallery Image" },
 
     // Portrait Images
     { id: 201, src: "/assets/Gallery/portrait/WhatsApp Image 2025-10-22 at 18.52.51_7df4e4fc.jpg", type: "portrait", alt: "Gallery Image" },
