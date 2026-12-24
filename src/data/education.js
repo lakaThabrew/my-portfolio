@@ -38,6 +38,22 @@ export const education = [
 
 const certificationsRaw = [
     {
+        name: "AI/ML Engineer - stage 3",
+        issuer: "SLIIT Faculty of Computing",
+        logo: "/assets/Logoes/SLIIT.png",
+        date: "2026",
+        credentialId: "t4cevxdbsv",
+        category: "Artificial Intelligence & Machine Learning"
+    },
+    {
+        name: "Foundations of AI for Software Development",
+        issuer: "GitKraken",
+        logo: "/assets/Logoes/gitkraken.png",
+        date: "2026",
+        credentialId: "xnm5ucwz4t",
+        category: "Software Engineering & Programming"
+    },
+    {
         name: "Introduction of Cyber Security",
         issuer: "Cisco Networking Academy",
         logo: "/assets/Logoes/cisco.png",
