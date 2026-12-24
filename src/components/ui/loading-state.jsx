@@ -37,12 +37,12 @@ const PATTERNS = {
 
 function useProgress(durationMs = 2000) {
   const [progress, setProgress] = useState(0);
-  
+
   useEffect(() => {
     const interval = 30; // update every 30ms
     const steps = durationMs / interval;
     const increment = 100 / steps;
-    
+
     const t = setInterval(() => {
       setProgress((p) => {
         if (p >= 100) {
@@ -52,10 +52,10 @@ function useProgress(durationMs = 2000) {
         return Math.min(p + increment, 100);
       });
     }, interval);
-    
+
     return () => clearInterval(t);
   }, [durationMs]);
-  
+
   return `${Math.floor(progress)}%`;
 }
 

@@ -1,8 +1,12 @@
 import React from "react";
 import {
-  Github, Linkedin, Mail, MapPin,
-  Phone, Heart,
-  ChevronRight
+  Github,
+  Linkedin,
+  Mail,
+  MapPin,
+  Phone,
+  Heart,
+  ChevronRight,
 } from "lucide-react";
 import { FaWhatsapp, FaFacebookF, FaInstagram } from "react-icons/fa";
 import { AnimatePresence, motion } from "framer-motion";
@@ -87,11 +91,7 @@ const Footer = ({
         <div className="absolute top-[20%] left-0 w-[400px] h-[400px] bg-brand-secondary/5 rounded-full blur-[100px] pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-
-
-
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 mb-12">
-
             {/* Brand Column (4 Cols) */}
             <div className="lg:col-span-4 space-y-6">
               <div className="flex items-center gap-2 mb-2">
@@ -104,7 +104,8 @@ const Footer = ({
               </div>
 
               <p className="text-gray-400 leading-relaxed pr-6">
-                A passionate Full Stack Developer and UI/UX Designer crafting pixel-perfect, engaging, and accessible digital experiences.
+                A passionate Full Stack Developer and UI/UX Designer crafting
+                pixel-perfect, engaging, and accessible digital experiences.
               </p>
 
               <div className="flex flex-col gap-3 pt-2">
@@ -128,7 +129,9 @@ const Footer = ({
 
             {/* Navigation Columns (2 Cols each) */}
             <div className="lg:col-span-2">
-              <h4 className="text-white font-bold text-lg mb-6 border-l-4 border-brand-primary pl-3">Explore</h4>
+              <h4 className="text-white font-bold text-lg mb-6 border-l-4 border-brand-primary pl-3">
+                Explore
+              </h4>
               <ul className="space-y-2">
                 {exploreLinks.map((item) => (
                   <FooterLink
@@ -141,7 +144,9 @@ const Footer = ({
             </div>
 
             <div className="lg:col-span-2">
-              <h4 className="text-white font-bold text-lg mb-6 border-l-4 border-brand-secondary pl-3">Resume</h4>
+              <h4 className="text-white font-bold text-lg mb-6 border-l-4 border-brand-secondary pl-3">
+                Resume
+              </h4>
               <ul className="space-y-2">
                 {resumeLinks.map((item) => (
                   <FooterLink
@@ -155,7 +160,9 @@ const Footer = ({
 
             {/* Socials (3 Cols) */}
             <div className="lg:col-span-3">
-              <h4 className="text-white font-bold text-lg mb-6 border-l-4 border-brand-accent pl-3">Connect</h4>
+              <h4 className="text-white font-bold text-lg mb-6 border-l-4 border-brand-accent pl-3">
+                Connect
+              </h4>
               <div className="grid grid-cols-4 gap-3">
                 {socialLinks.map((social, idx) => (
                   <a
@@ -171,22 +178,33 @@ const Footer = ({
                 ))}
               </div>
             </div>
-
           </div>
 
           {/* Copyright */}
           <div className="border-t border-white/10 pt-8 mt-8 flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-gray-500 text-sm">
-              &copy; {new Date().getFullYear()} {personalInfo.name}. All rights reserved.
+              &copy; {new Date().getFullYear()} {personalInfo.name}. All rights
+              reserved.
             </p>
 
             <div className="flex items-center gap-6">
-              <button onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })} className="text-gray-500 hover:text-white text-sm transition-colors">
+              <button
+                onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+                className="text-gray-500 hover:text-white text-sm transition-colors"
+              >
                 Back to Top
               </button>
               <div className="h-4 w-px bg-white/10"></div>
               <p className="text-gray-600 text-sm flex items-center gap-1.5 bg-white/5 px-3 py-1 rounded-full">
-                Made with <Heart size={12} className="text-red-500 fill-red-500 animate-pulse" /> by <span className="text-gray-300">{personalInfo.name.split(" ")[0]}</span>
+                Made with{" "}
+                <Heart
+                  size={12}
+                  className="text-red-500 fill-red-500 animate-pulse"
+                />{" "}
+                by{" "}
+                <span className="text-gray-300">
+                  {personalInfo.name.split(" ")[0]}
+                </span>
               </p>
             </div>
           </div>

@@ -31,7 +31,9 @@ const ImageCard = ({ src, alt, onLoad }) => (
       alt={alt || "Gallery Image"}
       loading="lazy"
       onLoad={onLoad}
-      onError={(e) => { e.target.style.opacity = "0"; }}
+      onError={(e) => {
+        e.target.style.opacity = "0";
+      }}
       className="w-full h-full object-cover opacity-75 hover:opacity-100 transition-opacity duration-300"
     />
   </div>
@@ -53,9 +55,10 @@ const ParallaxGallery = () => {
   }, []);
 
   const colMedia = useMemo(() => {
-    const base = IMAGE_SRCS.length >= 8
-      ? shuffle(IMAGE_SRCS)
-      : shuffle([...IMAGE_SRCS, ...IMAGE_SRCS, ...IMAGE_SRCS]);
+    const base =
+      IMAGE_SRCS.length >= 8
+        ? shuffle(IMAGE_SRCS)
+        : shuffle([...IMAGE_SRCS, ...IMAGE_SRCS, ...IMAGE_SRCS]);
     const col1Base = base.filter((_, i) => i % 4 === 0);
     const col2Base = base.filter((_, i) => i % 4 === 1);
     const col3Base = base.filter((_, i) => i % 4 === 2);
@@ -81,8 +84,16 @@ const ParallaxGallery = () => {
   });
 
   // Banner unfurl: rounded pill -> full screen
-  const bannerWidth = useTransform(smoothProgress, [0, 0.15], ["88vw", "100vw"]);
-  const bannerHeight = useTransform(smoothProgress, [0, 0.15], ["78vh", "100vh"]);
+  const bannerWidth = useTransform(
+    smoothProgress,
+    [0, 0.15],
+    ["88vw", "100vw"],
+  );
+  const bannerHeight = useTransform(
+    smoothProgress,
+    [0, 0.15],
+    ["78vh", "100vh"],
+  );
   const bannerRadius = useTransform(smoothProgress, [0, 0.15], ["40px", "0px"]);
   const bannerBorder = useTransform(smoothProgress, [0, 0.15], ["3px", "0px"]);
 
