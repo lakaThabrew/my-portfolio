@@ -62,6 +62,9 @@ export const galleryImages = [
     { id: 159, src: "/assets/Gallery/Landscape/WhatsApp Image 2026-11-01 at 8.32.32 AM (2).jpeg", type: "landscape", alt: "Gallery Image" },
     { id: 160, src: "/assets/Gallery/Landscape/WhatsApp Image 2026-11-01 at 8.32.33 AM (1).jpeg", type: "landscape", alt: "Gallery Image" },
     { id: 161, src: "/assets/Gallery/Landscape/WhatsApp Image 2026-11-01 at 8.32.33 AM (2).jpeg", type: "landscape", alt: "Gallery Image" },
+    { id: 162, src: "/assets/Gallery/Landscape/WhatsApp Image 2026-12-24 at 12.17.40 PM.jpeg", type: "landscape", alt: "Gallery Image" },
+    { id: 163, src: "/assets/Gallery/Landscape/WhatsApp Image 2026-12-24 at 12.17.41 PM.jpeg", type: "landscape", alt: "Gallery Image" },
+    { id: 164, src: "/assets/Gallery/Landscape/WhatsApp Image 2026-12-24 at 12.17.49 PM.jpeg", type: "landscape", alt: "Gallery Image" },
 
     // Portrait Images
     { id: 201, src: "/assets/Gallery/portrait/WhatsApp Image 2025-10-22 at 18.52.51_7df4e4fc.jpg", type: "portrait", alt: "Gallery Image" },
@@ -78,5 +81,7 @@ export const galleryImages = [
     { id: 212, src: "/assets/Gallery/portrait/WhatsApp Image 2026-06-12 at 10.33.21 PM.jpeg", type: "portrait", alt: "Gallery Image" },
     { id: 213, src: "/assets/Gallery/portrait/WhatsApp Image 2026-08-08 at 12.11.12 AM (1).jpeg", type: "portrait", alt: "Gallery Image" },
     { id: 214, src: "/assets/Gallery/portrait/nr (234).jpg", type: "portrait", alt: "Gallery Image" },
-    { id: 215, src: "/assets/Gallery/portrait/WhatsApp Image 2026-11-01 at 8.32.33 AM.jpeg", type: "portrait", alt: "Gallery Image" }
+    { id: 215, src: "/assets/Gallery/portrait/WhatsApp Image 2026-11-01 at 8.32.33 AM.jpeg", type: "portrait", alt: "Gallery Image" },
+    { id: 216, src: "/assets/Gallery/portrait/WhatsApp Image 2026-12-24 at 12.17.44 PM.jpeg", type: "portrait", alt: "Gallery Image" },
+    { id: 217, src: "/assets/Gallery/portrait/WhatsApp Image 2026-12-24 at 12.17.53 PM.jpeg", type: "portrait", alt: "Gallery Image" }
 ].sort(() => Math.random() - 0.5); // Randomize order for a dynamic feel
