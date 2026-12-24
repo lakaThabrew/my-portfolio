@@ -8,8 +8,6 @@ import {
 } from '../../config/seasonalConfig';
 import SeasonalManager from './SeasonalManager';
 
-
-
 describe('Seasonal Date Detection Engine', () => {
   test('calculates Easter Sunday accurately across multiple years', () => {
     const e2025 = getEasterSunday(2025);

@@ -7,13 +7,15 @@ description: |
 
 on:
   schedule:
-    - cron: '0 9 * * 1'  # Every Monday at 09:00 UTC
+    - cron: "0 9 * * 1" # Every Monday at 09:00 UTC
   workflow_dispatch:
 ---
+
 permissions:
-  issues: write
+issues: write
 
 # Weekly Repo Status
+
 Create an upbeat weekly status report for the repo as a GitHub issue.
 
 ## What to include

@@ -220,13 +220,17 @@ const ProjectPage = ({ projects }) => {
                 </h2>
 
                 <p className="text-gray-600 dark:text-gray-300 text-base leading-relaxed">
-                  {selectedProject.longDescription || selectedProject.description}
+                  {selectedProject.longDescription ||
+                    selectedProject.description}
                 </p>
 
                 {selectedProject.features?.length > 0 && (
                   <div className="space-y-3">
                     <h3 className="font-semibold text-gray-900 dark:text-white flex items-center gap-2 text-sm uppercase tracking-wider">
-                      <ExternalLink size={16} className="text-brand-secondary" />
+                      <ExternalLink
+                        size={16}
+                        className="text-brand-secondary"
+                      />
                       Key Features
                     </h3>
                     <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">

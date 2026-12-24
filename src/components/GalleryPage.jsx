@@ -64,7 +64,7 @@ const GalleryPage = () => {
             A collection of moments and perspectives captured through my lens.
           </motion.p>
         </motion.div>
- 
+
         {/* Masonry Grid */}
         <motion.div
           className="columns-1 sm:columns-2 md:columns-3 lg:columns-4 gap-4 space-y-4"
@@ -123,7 +123,10 @@ const GalleryPage = () => {
                 <X size={28} />
               </button>
 
-              <div className="relative max-w-full max-h-full" onClick={(e) => e.stopPropagation()}>
+              <div
+                className="relative max-w-full max-h-full"
+                onClick={(e) => e.stopPropagation()}
+              >
                 <motion.div
                   layoutId={`image-${selectedImage.id}`}
                   className="rounded-lg overflow-hidden shadow-2xl"
@@ -134,10 +137,12 @@ const GalleryPage = () => {
                     className="max-w-full max-h-[80vh] sm:max-h-[85vh] object-contain rounded-lg shadow-2xl"
                   />
                 </motion.div>
-                
+
                 {/* Optional: Add image info/alt text below image for better UX if needed */}
                 <div className="mt-4 text-center">
-                  <p className="text-white/60 text-sm font-medium">{selectedImage.alt}</p>
+                  <p className="text-white/60 text-sm font-medium">
+                    {selectedImage.alt}
+                  </p>
                 </div>
               </div>
             </motion.div>

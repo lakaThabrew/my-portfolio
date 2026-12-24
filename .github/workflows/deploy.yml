@@ -5,10 +5,10 @@ on:
     branches:
       - main
     paths-ignore:
-      - 'README.md'
-      - '.gitattributes'
-      - '.github/**'
-      - '.vscode/**'
+      - "README.md"
+      - ".gitattributes"
+      - ".github/**"
+      - ".vscode/**"
   workflow_dispatch:
 
 permissions:
@@ -56,4 +56,3 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-

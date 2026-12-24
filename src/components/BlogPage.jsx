@@ -1,7 +1,7 @@
-import React from 'react';
-import { motion } from 'framer-motion';
-import { ExternalLink, Calendar, User } from 'lucide-react';
-import blogsData from '../data/blogs.json';
+import React from "react";
+import { motion } from "framer-motion";
+import { ExternalLink, Calendar, User } from "lucide-react";
+import blogsData from "../data/blogs.json";
 
 const BlogPage = () => {
   const posts = blogsData || [];
@@ -24,21 +24,21 @@ const BlogPage = () => {
   };
 
   const formatDate = (dateString) => {
-    const options = { year: 'numeric', month: 'long', day: 'numeric' };
+    const options = { year: "numeric", month: "long", day: "numeric" };
     return new Date(dateString).toLocaleDateString(undefined, options);
   };
 
   const getExcerpt = (htmlContent) => {
     if (!htmlContent) return "";
-    const doc = new DOMParser().parseFromString(htmlContent, 'text/html');
+    const doc = new DOMParser().parseFromString(htmlContent, "text/html");
     const text = doc.body.textContent || "";
     return text.length > 150 ? text.substring(0, 150) + "..." : text;
   };
 
   const extractImage = (htmlContent) => {
     if (!htmlContent) return null;
-    const doc = new DOMParser().parseFromString(htmlContent, 'text/html');
-    const imgElement = doc.querySelector('img');
+    const doc = new DOMParser().parseFromString(htmlContent, "text/html");
+    const imgElement = doc.querySelector("img");
     return imgElement ? imgElement.src : null;
   };
 
@@ -64,7 +64,9 @@ const BlogPage = () => {
 
         {posts.length === 0 ? (
           <div className="text-center p-8 glass dark:glass-dark rounded-2xl">
-             <p className="text-gray-600 dark:text-gray-400 text-lg">No blog posts found.</p>
+            <p className="text-gray-600 dark:text-gray-400 text-lg">
+              No blog posts found.
+            </p>
           </div>
         ) : (
           <motion.div
@@ -84,14 +86,19 @@ const BlogPage = () => {
                   <img
                     loading="lazy"
                     decoding="async"
-                    src={post.thumbnail || extractImage(post.content) || extractImage(post.description) || 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=2070&auto=format&fit=crop'}
+                    src={
+                      post.thumbnail ||
+                      extractImage(post.content) ||
+                      extractImage(post.description) ||
+                      "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=2070&auto=format&fit=crop"
+                    }
                     alt={post.title}
                     className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
                   />
                   <div className="absolute top-4 right-4 z-20">
-                     <span className="px-3 py-1 bg-white/90 dark:bg-gray-900/90 text-brand-primary backdrop-blur-sm rounded-full text-xs font-semibold shadow-sm">
-                        Medium
-                     </span>
+                    <span className="px-3 py-1 bg-white/90 dark:bg-gray-900/90 text-brand-primary backdrop-blur-sm rounded-full text-xs font-semibold shadow-sm">
+                      Medium
+                    </span>
                   </div>
                 </div>
 
@@ -99,23 +106,23 @@ const BlogPage = () => {
                   <h2 className="text-xl font-bold text-gray-900 dark:text-white mb-3 line-clamp-2 title-font hover:text-brand-primary transition-colors">
                     {post.title}
                   </h2>
-                  
+
                   <p className="text-gray-600 dark:text-gray-400 text-sm mb-4 line-clamp-3">
                     {getExcerpt(post.description)}
                   </p>
 
                   <div className="mt-auto pt-4 border-t border-gray-100 dark:border-gray-700">
                     <div className="flex justify-between items-center text-xs text-gray-500 dark:text-gray-400 mb-4">
-                       <span className="flex items-center gap-1">
-                          <User size={14} />
-                          {post.author}
-                       </span>
-                       <span className="flex items-center gap-1">
-                          <Calendar size={14} />
-                          {formatDate(post.pubDate)}
-                       </span>
+                      <span className="flex items-center gap-1">
+                        <User size={14} />
+                        {post.author}
+                      </span>
+                      <span className="flex items-center gap-1">
+                        <Calendar size={14} />
+                        {formatDate(post.pubDate)}
+                      </span>
                     </div>
-                    
+
                     <a
                       href={post.link}
                       target="_blank"

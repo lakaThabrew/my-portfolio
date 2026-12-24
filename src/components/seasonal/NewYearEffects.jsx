@@ -1,5 +1,5 @@
-import React, { useEffect, useRef, useState, useMemo } from 'react';
-import { getNewYearCountdownState } from '../../config/seasonalConfig';
+import { useEffect, useRef, useState, useMemo } from "react";
+import { getNewYearCountdownState } from "../../config/seasonalConfig";
 
 /**
  * NewYearEffects
@@ -10,7 +10,9 @@ import { getNewYearCountdownState } from '../../config/seasonalConfig';
  */
 const NewYearEffects = ({ reducedMotion = false }) => {
   const canvasRef = useRef(null);
-  const [countdown, setCountdown] = useState(() => getNewYearCountdownState(new Date()));
+  const [countdown, setCountdown] = useState(() =>
+    getNewYearCountdownState(new Date()),
+  );
   const wasCelebratingRef = useRef(false);
 
   // Update countdown once per second using local time
@@ -24,7 +26,7 @@ const NewYearEffects = ({ reducedMotion = false }) => {
 
   // Gold & silver confetti particles (pure CSS transform)
   const confetti = useMemo(() => {
-    const colors = ['#fbbf24', '#f8fafc', '#cbd5e1', '#fde68a', '#38bdf8'];
+    const colors = ["#fbbf24", "#f8fafc", "#cbd5e1", "#fde68a", "#38bdf8"];
     return Array.from({ length: 24 }, (_, i) => ({
       id: i,
       left: ((i * 19.3 + 4) % 96) + 2,
@@ -44,7 +46,7 @@ const NewYearEffects = ({ reducedMotion = false }) => {
     if (reducedMotion) return undefined;
     const canvas = canvasRef.current;
     if (!canvas) return undefined;
-    const ctx = canvas.getContext('2d');
+    const ctx = canvas.getContext("2d");
     if (!ctx) return undefined;
 
     let width = window.innerWidth;
@@ -62,11 +64,11 @@ const NewYearEffects = ({ reducedMotion = false }) => {
     let launchDelay = 1800;
 
     const palette = [
-      '251, 191, 36',  // gold
-      '253, 224, 71',  // bright gold
-      '226, 232, 240', // silver
-      '56, 189, 248',  // brand sky accent
-      '244, 114, 182', // subtle rose accent
+      "251, 191, 36", // gold
+      "253, 224, 71", // bright gold
+      "226, 232, 240", // silver
+      "56, 189, 248", // brand sky accent
+      "244, 114, 182", // subtle rose accent
     ];
 
     const spawnBurst = (cx, cy, size = 1) => {
@@ -89,7 +91,6 @@ const NewYearEffects = ({ reducedMotion = false }) => {
       }
     };
 
-
     const handleResize = () => {
       width = window.innerWidth;
       height = window.innerHeight;
@@ -100,7 +101,7 @@ const NewYearEffects = ({ reducedMotion = false }) => {
       ctx.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
     };
 
-    window.addEventListener('resize', handleResize);
+    window.addEventListener("resize", handleResize);
 
     const launchRocket = () => {
       const x = width * (0.16 + Math.random() * 0.68);
@@ -118,7 +119,14 @@ const NewYearEffects = ({ reducedMotion = false }) => {
     if (countdown.isCelebrating && !wasCelebratingRef.current) {
       wasCelebratingRef.current = true;
       [0.25, 0.5, 0.75].forEach((point, index) => {
-        rockets.push({ x: width * point, y: height + 4, vx: (index - 1) * 0.2, vy: -7, apex: height * (0.17 + (index % 2) * 0.05), color: palette[index] });
+        rockets.push({
+          x: width * point,
+          y: height + 4,
+          vx: (index - 1) * 0.2,
+          vy: -7,
+          apex: height * (0.17 + (index % 2) * 0.05),
+          color: palette[index],
+        });
       });
     } else if (!countdown.isCelebrating) {
       wasCelebratingRef.current = false;
@@ -130,7 +138,9 @@ const NewYearEffects = ({ reducedMotion = false }) => {
       if (now - lastLaunch > launchDelay && rockets.length < 2) {
         launchRocket();
         lastLaunch = now;
-        launchDelay = countdown.isCelebrating ? 2400 + Math.random() * 1700 : 4200 + Math.random() * 4300;
+        launchDelay = countdown.isCelebrating
+          ? 2400 + Math.random() * 1700
+          : 4200 + Math.random() * 4300;
       }
 
       for (let i = rockets.length - 1; i >= 0; i -= 1) {
@@ -180,12 +190,12 @@ const NewYearEffects = ({ reducedMotion = false }) => {
     render(lastLaunch);
 
     return () => {
-      window.removeEventListener('resize', handleResize);
+      window.removeEventListener("resize", handleResize);
       cancelAnimationFrame(rafId);
     };
   }, [reducedMotion, countdown.isCelebrating]);
 
-  const pad = (n) => String(n).padStart(2, '0');
+  const pad = (n) => String(n).padStart(2, "0");
 
   return (
     <div className="pointer-events-none" aria-hidden="false">
@@ -199,7 +209,10 @@ const NewYearEffects = ({ reducedMotion = false }) => {
       )}
 
       {/* Golden & Silver Confetti */}
-      <div className="fixed inset-0 z-[15] overflow-hidden pointer-events-none" aria-hidden="true">
+      <div
+        className="fixed inset-0 z-[15] overflow-hidden pointer-events-none"
+        aria-hidden="true"
+      >
         {(reducedMotion ? confetti.slice(0, 8) : confetti).map((c) => (
           <span
             key={c.id}
@@ -209,12 +222,12 @@ const NewYearEffects = ({ reducedMotion = false }) => {
               width: `${c.width}px`,
               height: `${c.height}px`,
               backgroundColor: c.color,
-              '--confetti-duration': `${c.duration}s`,
-              '--confetti-delay': `${c.delay}s`,
-              '--confetti-drift': `${c.drift}px`,
-              '--confetti-spin': c.spin,
-              '--confetti-opacity': c.opacity,
-              boxShadow: '0 0 6px rgba(251, 191, 36, 0.35)',
+              "--confetti-duration": `${c.duration}s`,
+              "--confetti-delay": `${c.delay}s`,
+              "--confetti-drift": `${c.drift}px`,
+              "--confetti-spin": c.spin,
+              "--confetti-opacity": c.opacity,
+              boxShadow: "0 0 6px rgba(251, 191, 36, 0.35)",
             }}
           />
         ))}
@@ -224,12 +237,28 @@ const NewYearEffects = ({ reducedMotion = false }) => {
       <div className="fixed bottom-4 right-4 z-[38] pointer-events-none">
         <div
           className="rounded-2xl border border-amber-400/25 bg-[#0f1115]/82 px-3.5 py-2 backdrop-blur-xl shadow-2xl transition-colors duration-500"
-          style={{ boxShadow: '0 10px 30px rgba(0,0,0,0.45), 0 0 22px rgba(251,191,36,0.18)' }}
+          style={{
+            boxShadow:
+              "0 10px 30px rgba(0,0,0,0.45), 0 0 22px rgba(251,191,36,0.18)",
+          }}
         >
           {countdown.isCelebrating ? (
-            <div className="flex items-center gap-2 text-xs font-semibold tracking-wide text-amber-200" aria-live="polite">
-              <svg viewBox="0 0 20 20" className="h-4 w-4 text-amber-300" fill="none" aria-hidden="true">
-                <path d="M10 2v4M10 14v4M2 10h4M14 10h4M4.3 4.3l2.8 2.8M12.9 12.9l2.8 2.8M15.7 4.3l-2.8 2.8M7.1 12.9l-2.8 2.8" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+            <div
+              className="flex items-center gap-2 text-xs font-semibold tracking-wide text-amber-200"
+              aria-live="polite"
+            >
+              <svg
+                viewBox="0 0 20 20"
+                className="h-4 w-4 text-amber-300"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M10 2v4M10 14v4M2 10h4M14 10h4M4.3 4.3l2.8 2.8M12.9 12.9l2.8 2.8M15.7 4.3l-2.8 2.8M7.1 12.9l-2.8 2.8"
+                  stroke="currentColor"
+                  strokeWidth="1.6"
+                  strokeLinecap="round"
+                />
               </svg>
               <span>Welcome {countdown.targetYear}</span>
             </div>
@@ -249,7 +278,9 @@ const NewYearEffects = ({ reducedMotion = false }) => {
                 <span className="text-amber-400/60">:</span>
                 <span>{pad(countdown.minutes)}m</span>
                 <span className="text-amber-400/60">:</span>
-                <span className="text-amber-200">{pad(countdown.seconds)}s</span>
+                <span className="text-amber-200">
+                  {pad(countdown.seconds)}s
+                </span>
               </div>
             </div>
           )}

@@ -22,7 +22,8 @@ const NavBar = ({
             onClick={() => setCurrentPage("home")}
             className="text-2xl font-black tracking-tighter text-gray-900 dark:text-white"
           >
-            {personalInfo.name.split(' ')[0]}<span className="text-brand-primary">.</span>
+            {personalInfo.name.split(" ")[0]}
+            <span className="text-brand-primary">.</span>
           </button>
         </div>
 
@@ -33,9 +34,10 @@ const NavBar = ({
               key={id}
               onClick={() => setCurrentPage(id)}
               className={`relative px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 group flex items-center gap-2
-                ${currentPage === id
-                  ? "text-white"
-                  : "text-gray-600 dark:text-gray-300 hover:text-brand-primary dark:hover:text-white"
+                ${
+                  currentPage === id
+                    ? "text-white"
+                    : "text-gray-600 dark:text-gray-300 hover:text-brand-primary dark:hover:text-white"
                 }`}
             >
               {currentPage === id && (
@@ -93,9 +95,10 @@ const NavBar = ({
                     setIsMenuOpen(false);
                   }}
                   className={`flex items-center gap-3 px-4 py-3 rounded-xl transition-all duration-200
-                    ${currentPage === id
-                      ? "bg-brand-primary text-white shadow-brand-primary/25 shadow-lg"
-                      : "text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800"
+                    ${
+                      currentPage === id
+                        ? "bg-brand-primary text-white shadow-brand-primary/25 shadow-lg"
+                        : "text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800"
                     }`}
                 >
                   <Icon size={18} />

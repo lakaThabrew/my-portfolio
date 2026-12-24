@@ -82,7 +82,8 @@ const ASMRStaticBackground = ({ className, children }) => {
         this.vy *= 0.95;
         this.vx += (Math.random() - 0.5) * 0.04;
         this.vy += (Math.random() - 0.5) * 0.04;
-        this.rotation += this.rotationSpeed + (Math.abs(this.vx) + Math.abs(this.vy)) * 0.05;
+        this.rotation +=
+          this.rotationSpeed + (Math.abs(this.vx) + Math.abs(this.vy)) * 0.05;
 
         if (this.x < -20) this.x = width + 20;
         if (this.x > width + 20) this.x = -20;
@@ -162,16 +163,33 @@ const ASMRStaticBackground = ({ className, children }) => {
     };
   }, []);
 
-  return (
-    React.createElement("div", { className: cn("fixed inset-0 w-full h-full overflow-hidden bg-[#0a0a0c]", className) },
-      React.createElement("canvas", { ref: canvasRef, className: "absolute inset-0 block w-full h-full" }),
-      children,
-      React.createElement("div", {
-        className: "fixed top-0 left-0 w-4 h-4 rounded-full border border-white/20 pointer-events-none z-50",
-        style: { transform: "translate(calc(var(--mouse-x, -100px) - 50%), calc(var(--mouse-y, -100px) - 50%))", transition: "transform 75ms ease-out" }
-      }),
-      React.createElement("style", null, ":root { --mouse-x: -100px; --mouse-y: -100px; }")
-    )
+  return React.createElement(
+    "div",
+    {
+      className: cn(
+        "fixed inset-0 w-full h-full overflow-hidden bg-[#0a0a0c]",
+        className,
+      ),
+    },
+    React.createElement("canvas", {
+      ref: canvasRef,
+      className: "absolute inset-0 block w-full h-full",
+    }),
+    children,
+    React.createElement("div", {
+      className:
+        "fixed top-0 left-0 w-4 h-4 rounded-full border border-white/20 pointer-events-none z-50",
+      style: {
+        transform:
+          "translate(calc(var(--mouse-x, -100px) - 50%), calc(var(--mouse-y, -100px) - 50%))",
+        transition: "transform 75ms ease-out",
+      },
+    }),
+    React.createElement(
+      "style",
+      null,
+      ":root { --mouse-x: -100px; --mouse-y: -100px; }",
+    ),
   );
 };
 

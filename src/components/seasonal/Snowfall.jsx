@@ -1,4 +1,4 @@
-import React, { useMemo } from 'react';
+import React, { useMemo } from "react";
 
 /**
  * Snowfall
@@ -13,12 +13,12 @@ const Snowfall = ({ reducedMotion = false, count = 42 }) => {
       const depth = i % 5;
       const isFar = depth < 2;
       const size = isFar ? 2.2 + ((i * 1.3) % 2.1) : 4.2 + ((i * 1.7) % 3.4);
-      const left = ((i * 23.7 + 7) % 100);
+      const left = (i * 23.7 + 7) % 100;
       const duration = isFar ? 17 + ((i * 3.1) % 9) : 10 + ((i * 2.3) % 7);
       const delay = -((i * 1.9) % duration);
       const drift = (i % 2 === 0 ? 1 : -1) * (12 + ((i * 9) % 32));
       const spin = (i % 2 === 0 ? 1 : -1) * (70 + ((i * 31) % 170));
-      const opacity = isFar ? 0.2 + ((i % 4) * 0.07) : 0.42 + ((i % 3) * 0.09);
+      const opacity = isFar ? 0.2 + (i % 4) * 0.07 : 0.42 + (i % 3) * 0.09;
       const isCrystal = !isFar && i % 9 === 0;
 
       items.push({
@@ -56,10 +56,12 @@ const Snowfall = ({ reducedMotion = false, count = 42 }) => {
               height: `${flake.size * 2.2}px`,
               animationDuration: `${flake.duration}s`,
               animationDelay: `${flake.delay}s`,
-              '--snow-drift': `${flake.drift}px`,
-              '--snow-spin': `${flake.spin}deg`,
-              '--snow-opacity': flake.opacity,
-              filter: flake.isFar ? 'blur(0.5px)' : 'drop-shadow(0 0 3px rgba(186, 230, 253, 0.45))',
+              "--snow-drift": `${flake.drift}px`,
+              "--snow-spin": `${flake.spin}deg`,
+              "--snow-opacity": flake.opacity,
+              filter: flake.isFar
+                ? "blur(0.5px)"
+                : "drop-shadow(0 0 3px rgba(186, 230, 253, 0.45))",
             }}
             fill="none"
           >
@@ -80,14 +82,16 @@ const Snowfall = ({ reducedMotion = false, count = 42 }) => {
               height: `${flake.size}px`,
               animationDuration: `${flake.duration}s`,
               animationDelay: `${flake.delay}s`,
-              '--snow-drift': `${flake.drift}px`,
-              '--snow-spin': `${flake.spin}deg`,
-              '--snow-opacity': flake.opacity,
+              "--snow-drift": `${flake.drift}px`,
+              "--snow-spin": `${flake.spin}deg`,
+              "--snow-opacity": flake.opacity,
               opacity: flake.isFar ? 0.8 : 1,
-              filter: flake.isFar ? 'blur(0.6px)' : 'drop-shadow(0 0 3px rgba(224,242,254,0.55))',
+              filter: flake.isFar
+                ? "blur(0.6px)"
+                : "drop-shadow(0 0 3px rgba(224,242,254,0.55))",
             }}
           />
-        )
+        ),
       )}
     </div>
   );

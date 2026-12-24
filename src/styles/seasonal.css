@@ -13,17 +13,21 @@
     opacity: var(--snow-opacity, 0.7);
   }
   28% {
-    transform: translate3d(calc(var(--snow-drift, 30px) * 0.22), 18vh, 0) rotate(calc(var(--snow-spin, 90deg) * 0.22));
+    transform: translate3d(calc(var(--snow-drift, 30px) * 0.22), 18vh, 0)
+      rotate(calc(var(--snow-spin, 90deg) * 0.22));
   }
   54% {
-    transform: translate3d(calc(var(--snow-drift, 30px) * 0.68), 48vh, 0) rotate(calc(var(--snow-spin, 90deg) * 0.68));
+    transform: translate3d(calc(var(--snow-drift, 30px) * 0.68), 48vh, 0)
+      rotate(calc(var(--snow-spin, 90deg) * 0.68));
   }
   78% {
-    transform: translate3d(calc(var(--snow-drift, 30px) * 0.85), 78vh, 0) rotate(calc(var(--snow-spin, 90deg) * 0.85));
+    transform: translate3d(calc(var(--snow-drift, 30px) * 0.85), 78vh, 0)
+      rotate(calc(var(--snow-spin, 90deg) * 0.85));
     opacity: var(--snow-opacity, 0.7);
   }
   100% {
-    transform: translate3d(var(--snow-drift, 30px), 112vh, 0) rotate(var(--snow-spin, 90deg));
+    transform: translate3d(var(--snow-drift, 30px), 112vh, 0)
+      rotate(var(--snow-spin, 90deg));
     opacity: 0;
   }
 }
@@ -39,10 +43,19 @@
 
 /* --- Christmas Fairy Lights --- */
 @keyframes seasonal-bulb-glow {
-  0%, 100% { opacity: 0.62; }
-  46% { opacity: 0.78; }
-  53% { opacity: 1; }
-  61% { opacity: 0.76; }
+  0%,
+  100% {
+    opacity: 0.62;
+  }
+  46% {
+    opacity: 0.78;
+  }
+  53% {
+    opacity: 1;
+  }
+  61% {
+    opacity: 0.76;
+  }
 }
 
 .seasonal-bulb {
@@ -53,10 +66,19 @@
 
 /* --- Interactive Characters --- */
 @keyframes seasonal-snowman-wiggle {
-  0%, 100% { transform: rotate(0deg) translateY(0); }
-  24% { transform: rotate(-4deg) translateY(-2px); }
-  52% { transform: rotate(3deg) translateY(-5px); }
-  78% { transform: rotate(-1deg) translateY(-1px); }
+  0%,
+  100% {
+    transform: rotate(0deg) translateY(0);
+  }
+  24% {
+    transform: rotate(-4deg) translateY(-2px);
+  }
+  52% {
+    transform: rotate(3deg) translateY(-5px);
+  }
+  78% {
+    transform: rotate(-1deg) translateY(-1px);
+  }
 }
 
 .seasonal-snowman-bounce {
@@ -65,10 +87,19 @@
 }
 
 @keyframes seasonal-santa-wave {
-  0%, 100% { transform: rotate(0deg); }
-  28% { transform: rotate(-11deg); }
-  53% { transform: rotate(7deg); }
-  76% { transform: rotate(-5deg); }
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  28% {
+    transform: rotate(-11deg);
+  }
+  53% {
+    transform: rotate(7deg);
+  }
+  76% {
+    transform: rotate(-5deg);
+  }
 }
 
 .seasonal-santa-hand {
@@ -82,16 +113,23 @@
     transform: translate3d(0, -12vh, 0) rotate(0deg);
     opacity: 0;
   }
-  9% { opacity: var(--confetti-opacity, 0.7); }
+  9% {
+    opacity: var(--confetti-opacity, 0.7);
+  }
   35% {
-    transform: translate3d(calc(var(--confetti-drift, 45px) * 0.2), 25vh, 0) rotate(calc(var(--confetti-spin, 540deg) * 0.25));
+    transform: translate3d(calc(var(--confetti-drift, 45px) * 0.2), 25vh, 0)
+      rotate(calc(var(--confetti-spin, 540deg) * 0.25));
   }
   65% {
-    transform: translate3d(calc(var(--confetti-drift, 45px) * 0.82), 65vh, 0) rotate(calc(var(--confetti-spin, 540deg) * 0.7));
+    transform: translate3d(calc(var(--confetti-drift, 45px) * 0.82), 65vh, 0)
+      rotate(calc(var(--confetti-spin, 540deg) * 0.7));
   }
-  91% { opacity: var(--confetti-opacity, 0.7); }
+  91% {
+    opacity: var(--confetti-opacity, 0.7);
+  }
   100% {
-    transform: translate3d(var(--confetti-drift, 45px), 112vh, 0) rotate(var(--confetti-spin, 540deg));
+    transform: translate3d(var(--confetti-drift, 45px), 112vh, 0)
+      rotate(var(--confetti-spin, 540deg));
     opacity: 0;
   }
 }
@@ -100,7 +138,8 @@
   position: fixed;
   top: 0;
   will-change: transform, opacity;
-  animation: seasonal-confetti-fall var(--confetti-duration, 9s) cubic-bezier(0.37, 0, 0.63, 1) infinite;
+  animation: seasonal-confetti-fall var(--confetti-duration, 9s)
+    cubic-bezier(0.37, 0, 0.63, 1) infinite;
   animation-delay: var(--confetti-delay, 0s);
 }
 
@@ -126,16 +165,23 @@
     transform: translate3d(0, 108vh, 0) scale(0.82) rotate(-8deg);
     opacity: 0;
   }
-  12% { opacity: var(--heart-opacity, 0.55); }
+  12% {
+    opacity: var(--heart-opacity, 0.55);
+  }
   34% {
-    transform: translate3d(calc(var(--heart-sway, 24px) * -0.35), 66vh, 0) scale(0.94) rotate(-2deg);
+    transform: translate3d(calc(var(--heart-sway, 24px) * -0.35), 66vh, 0)
+      scale(0.94) rotate(-2deg);
   }
   62% {
-    transform: translate3d(var(--heart-sway, 24px), 36vh, 0) scale(1) rotate(5deg);
+    transform: translate3d(var(--heart-sway, 24px), 36vh, 0) scale(1)
+      rotate(5deg);
   }
-  86% { opacity: var(--heart-opacity, 0.5); }
+  86% {
+    opacity: var(--heart-opacity, 0.5);
+  }
   100% {
-    transform: translate3d(calc(var(--heart-sway, 24px) * -0.45), -12vh, 0) scale(0.92) rotate(-3deg);
+    transform: translate3d(calc(var(--heart-sway, 24px) * -0.45), -12vh, 0)
+      scale(0.92) rotate(-3deg);
     opacity: 0;
   }
 }
@@ -144,31 +190,60 @@
   position: fixed;
   top: 0;
   will-change: transform, opacity;
-  animation: seasonal-heart-rise var(--heart-duration, 14s) cubic-bezier(0.42, 0, 0.58, 1) infinite;
+  animation: seasonal-heart-rise var(--heart-duration, 14s)
+    cubic-bezier(0.42, 0, 0.58, 1) infinite;
   animation-delay: var(--heart-delay, 0s);
 }
 
 /* --- Easter Float & Flutter --- */
 @keyframes seasonal-egg-float {
-  0%, 100% { transform: translateY(0px) rotate(-2deg); }
-  38% { transform: translateY(-7px) rotate(1deg); }
-  68% { transform: translateY(-11px) rotate(3deg); }
+  0%,
+  100% {
+    transform: translateY(0px) rotate(-2deg);
+  }
+  38% {
+    transform: translateY(-7px) rotate(1deg);
+  }
+  68% {
+    transform: translateY(-11px) rotate(3deg);
+  }
 }
 
 .seasonal-egg-bob {
   will-change: transform;
-  animation: seasonal-egg-float var(--egg-duration, 5s) cubic-bezier(0.37, 0, 0.63, 1) infinite;
+  animation: seasonal-egg-float var(--egg-duration, 5s)
+    cubic-bezier(0.37, 0, 0.63, 1) infinite;
   animation-delay: var(--egg-delay, 0s);
 }
 
 @keyframes seasonal-butterfly-drift {
-  0% { transform: translate3d(-10vw, var(--by-start, 30vh), 0) rotate(6deg); opacity: 0; }
-  10% { opacity: 0.78; }
-  28% { transform: translate3d(24vw, calc(var(--by-start, 30vh) - 2vh), 0) rotate(-3deg); }
-  46% { transform: translate3d(46vw, calc(var(--by-start, 30vh) + 4vh), 0) rotate(5deg); }
-  68% { transform: translate3d(71vw, calc(var(--by-start, 30vh) - 3vh), 0) rotate(-5deg); }
-  90% { opacity: 0.72; }
-  100% { transform: translate3d(110vw, calc(var(--by-start, 30vh) + 1vh), 0) rotate(2deg); opacity: 0; }
+  0% {
+    transform: translate3d(-10vw, var(--by-start, 30vh), 0) rotate(6deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.78;
+  }
+  28% {
+    transform: translate3d(24vw, calc(var(--by-start, 30vh) - 2vh), 0)
+      rotate(-3deg);
+  }
+  46% {
+    transform: translate3d(46vw, calc(var(--by-start, 30vh) + 4vh), 0)
+      rotate(5deg);
+  }
+  68% {
+    transform: translate3d(71vw, calc(var(--by-start, 30vh) - 3vh), 0)
+      rotate(-5deg);
+  }
+  90% {
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate3d(110vw, calc(var(--by-start, 30vh) + 1vh), 0)
+      rotate(2deg);
+    opacity: 0;
+  }
 }
 
 .seasonal-butterfly {
@@ -176,13 +251,19 @@
   top: 0;
   left: 0;
   will-change: transform, opacity;
-  animation: seasonal-butterfly-drift var(--bf-duration, 18s) ease-in-out infinite;
+  animation: seasonal-butterfly-drift var(--bf-duration, 18s) ease-in-out
+    infinite;
   animation-delay: var(--bf-delay, 0s);
 }
 
 @keyframes seasonal-wing-flap {
-  0%, 100% { transform: scaleX(1); }
-  50% { transform: scaleX(0.32); }
+  0%,
+  100% {
+    transform: scaleX(1);
+  }
+  50% {
+    transform: scaleX(0.32);
+  }
 }
 
 .seasonal-wing {
@@ -192,8 +273,12 @@
 
 /* --- Sinhala & Tamil New Year Motifs --- */
 @keyframes seasonal-mandala-spin {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 .seasonal-mandala {
@@ -202,9 +287,19 @@
 }
 
 @keyframes seasonal-flame-flicker {
-  0%, 100% { transform: scale(1, 1) rotate(-1deg); opacity: 0.92; }
-  35% { transform: scale(0.95, 1.08) rotate(1.5deg); opacity: 1; }
-  70% { transform: scale(1.04, 0.96) rotate(-2deg); opacity: 0.88; }
+  0%,
+  100% {
+    transform: scale(1, 1) rotate(-1deg);
+    opacity: 0.92;
+  }
+  35% {
+    transform: scale(0.95, 1.08) rotate(1.5deg);
+    opacity: 1;
+  }
+  70% {
+    transform: scale(1.04, 0.96) rotate(-2deg);
+    opacity: 0.88;
+  }
 }
 
 .seasonal-flame {
@@ -214,13 +309,19 @@
 
 /* --- Vesak Lanterns --- */
 @keyframes seasonal-lantern-sway {
-  0%, 100% { transform: rotate(-2.5deg); }
-  50% { transform: rotate(2.5deg); }
+  0%,
+  100% {
+    transform: rotate(-2.5deg);
+  }
+  50% {
+    transform: rotate(2.5deg);
+  }
 }
 
 .seasonal-lantern {
   transform-origin: top center;
-  animation: seasonal-lantern-sway var(--lantern-duration, 6.5s) ease-in-out infinite;
+  animation: seasonal-lantern-sway var(--lantern-duration, 6.5s) ease-in-out
+    infinite;
   animation-delay: var(--lantern-delay, 0s);
 }
 
@@ -252,13 +353,34 @@
 
 /* --- Halloween --- */
 @keyframes seasonal-bat-fly {
-  0% { transform: translate3d(-12vw, var(--bat-y, 20vh), 0) scale(var(--bat-scale, 1)); opacity: 0; }
-  8% { opacity: 0.76; }
-  24% { transform: translate3d(22vw, calc(var(--bat-y, 20vh) - 3vh), 0) scale(var(--bat-scale, 1)); }
-  47% { transform: translate3d(48vw, calc(var(--bat-y, 20vh) + 4vh), 0) scale(calc(var(--bat-scale, 1) * 1.04)); }
-  72% { transform: translate3d(76vw, calc(var(--bat-y, 20vh) - 2vh), 0) scale(var(--bat-scale, 1)); }
-  92% { opacity: 0.72; }
-  100% { transform: translate3d(114vw, calc(var(--bat-y, 20vh) + 2vh), 0) scale(var(--bat-scale, 1)); opacity: 0; }
+  0% {
+    transform: translate3d(-12vw, var(--bat-y, 20vh), 0)
+      scale(var(--bat-scale, 1));
+    opacity: 0;
+  }
+  8% {
+    opacity: 0.76;
+  }
+  24% {
+    transform: translate3d(22vw, calc(var(--bat-y, 20vh) - 3vh), 0)
+      scale(var(--bat-scale, 1));
+  }
+  47% {
+    transform: translate3d(48vw, calc(var(--bat-y, 20vh) + 4vh), 0)
+      scale(calc(var(--bat-scale, 1) * 1.04));
+  }
+  72% {
+    transform: translate3d(76vw, calc(var(--bat-y, 20vh) - 2vh), 0)
+      scale(var(--bat-scale, 1));
+  }
+  92% {
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate3d(114vw, calc(var(--bat-y, 20vh) + 2vh), 0)
+      scale(var(--bat-scale, 1));
+    opacity: 0;
+  }
 }
 
 .seasonal-bat {
@@ -266,13 +388,21 @@
   top: 0;
   left: 0;
   will-change: transform, opacity;
-  animation: seasonal-bat-fly var(--bat-duration, 14s) cubic-bezier(0.45, 0, 0.55, 1) infinite;
+  animation: seasonal-bat-fly var(--bat-duration, 14s)
+    cubic-bezier(0.45, 0, 0.55, 1) infinite;
   animation-delay: var(--bat-delay, 0s);
 }
 
 @keyframes seasonal-fog-drift {
-  0%, 100% { transform: translate3d(-2%, 0, 0) scaleX(1); opacity: 0.28; }
-  50% { transform: translate3d(2%, -3px, 0) scaleX(1.04); opacity: 0.4; }
+  0%,
+  100% {
+    transform: translate3d(-2%, 0, 0) scaleX(1);
+    opacity: 0.28;
+  }
+  50% {
+    transform: translate3d(2%, -3px, 0) scaleX(1.04);
+    opacity: 0.4;
+  }
 }
 
 .seasonal-fog {
@@ -281,26 +411,48 @@
 }
 
 @keyframes seasonal-pumpkin-bob {
-  0%, 100% { transform: translateY(0px) rotate(-0.8deg); }
-  42% { transform: translateY(-3px) rotate(0.5deg); }
-  70% { transform: translateY(-5px) rotate(1deg); }
+  0%,
+  100% {
+    transform: translateY(0px) rotate(-0.8deg);
+  }
+  42% {
+    transform: translateY(-3px) rotate(0.5deg);
+  }
+  70% {
+    transform: translateY(-5px) rotate(1deg);
+  }
 }
 
 .seasonal-pumpkin-float {
   will-change: transform;
-  animation: seasonal-pumpkin-bob var(--p-duration, 5.6s) cubic-bezier(0.37, 0, 0.63, 1) infinite;
+  animation: seasonal-pumpkin-bob var(--p-duration, 5.6s)
+    cubic-bezier(0.37, 0, 0.63, 1) infinite;
   animation-delay: var(--p-delay, 0s);
 }
 
 @keyframes seasonal-eye-blink {
-  0%, 44%, 48%, 100% { transform: scaleY(1); }
-  46% { transform: scaleY(0.12); }
+  0%,
+  44%,
+  48%,
+  100% {
+    transform: scaleY(1);
+  }
+  46% {
+    transform: scaleY(0.12);
+  }
 }
 
 @keyframes seasonal-pumpkin-glow {
-  0%, 100% { opacity: 0.48; }
-  42% { opacity: 0.66; }
-  58% { opacity: 0.52; }
+  0%,
+  100% {
+    opacity: 0.48;
+  }
+  42% {
+    opacity: 0.66;
+  }
+  58% {
+    opacity: 0.52;
+  }
 }
 
 .seasonal-pumpkin-eye {

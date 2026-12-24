@@ -14,9 +14,9 @@ const DesignPage = ({
     visible: {
       opacity: 1,
       transition: {
-        staggerChildren: 0.05
-      }
-    }
+        staggerChildren: 0.05,
+      },
+    },
   };
 
   const itemVariants = {
@@ -24,14 +24,13 @@ const DesignPage = ({
     visible: {
       y: 0,
       opacity: 1,
-      transition: { duration: 0.5 }
-    }
+      transition: { duration: 0.5 },
+    },
   };
 
   return (
     <div className="pt-24 sm:pt-28 lg:pt-32 pb-12 sm:pb-16 lg:pb-20 min-h-screen bg-transparent transition-colors duration-300">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
-
         <motion.div
           className="text-center mb-16"
           initial={{ opacity: 0, y: -20 }}
@@ -39,10 +38,15 @@ const DesignPage = ({
           transition={{ duration: 0.6 }}
         >
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 dark:text-white mb-6">
-            Creative <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-primary to-brand-accent">Playground</span>
+            Creative{" "}
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-primary to-brand-accent">
+              Playground
+            </span>
           </h1>
           <p className="text-lg text-gray-600 dark:text-gray-300 max-w-3xl mx-auto leading-relaxed">
-            A collection of my graphic design projects showcasing creativity, attention to detail, and design problem-solving across various mediums.
+            A collection of my graphic design projects showcasing creativity,
+            attention to detail, and design problem-solving across various
+            mediums.
           </p>
         </motion.div>
 
@@ -67,7 +71,11 @@ const DesignPage = ({
               >
                 <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 z-10 transition-colors duration-300 flex items-center justify-center">
                   <div className="w-12 h-12 rounded-full bg-white/90 text-gray-900 flex items-center justify-center opacity-0 group-hover:opacity-100 transform scale-50 group-hover:scale-100 transition-all duration-300">
-                    {design.type === 'video' ? <Play size={20} fill="currentColor" /> : <ExternalLink size={20} />}
+                    {design.type === "video" ? (
+                      <Play size={20} fill="currentColor" />
+                    ) : (
+                      <ExternalLink size={20} />
+                    )}
                   </div>
                 </div>
 
@@ -91,8 +99,12 @@ const DesignPage = ({
 
                 <div className="absolute top-3 right-3 z-20">
                   <span className="bg-black/50 backdrop-blur-sm text-white text-xs px-2 py-1 rounded-md flex items-center gap-1">
-                    {design.type === 'video' ? <Play size={10} /> : <ImageIcon size={10} />}
-                    {design.type === 'video' ? 'Video' : 'Image'}
+                    {design.type === "video" ? (
+                      <Play size={10} />
+                    ) : (
+                      <ImageIcon size={10} />
+                    )}
+                    {design.type === "video" ? "Video" : "Image"}
                   </span>
                 </div>
               </div>
@@ -146,8 +158,12 @@ const DesignPage = ({
               {/* Modal Header */}
               <div className="flex items-center justify-between p-4 border-b border-white/10 bg-gray-900">
                 <div>
-                  <h3 className="text-xl font-bold text-white">{selectedDesign.title}</h3>
-                  <p className="text-sm text-gray-400">{selectedDesign.client} • {selectedDesign.year}</p>
+                  <h3 className="text-xl font-bold text-white">
+                    {selectedDesign.title}
+                  </h3>
+                  <p className="text-sm text-gray-400">
+                    {selectedDesign.client} • {selectedDesign.year}
+                  </p>
                 </div>
                 <button
                   onClick={closeModal}
@@ -178,9 +194,10 @@ const DesignPage = ({
               </div>
 
               <div className="p-4 bg-gray-900 border-t border-white/10">
-                <p className="text-gray-300 text-sm max-w-3xl mx-auto text-center">{selectedDesign.description}</p>
+                <p className="text-gray-300 text-sm max-w-3xl mx-auto text-center">
+                  {selectedDesign.description}
+                </p>
               </div>
-
             </motion.div>
           </div>
         )}

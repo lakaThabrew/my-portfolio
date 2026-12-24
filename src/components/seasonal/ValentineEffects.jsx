@@ -1,4 +1,4 @@
-import React, { useMemo } from 'react';
+import React, { useMemo } from "react";
 
 /**
  * ValentineEffects
@@ -7,7 +7,7 @@ import React, { useMemo } from 'react';
  */
 const ValentineEffects = ({ reducedMotion = false }) => {
   const hearts = useMemo(() => {
-    const colors = ['#fb7185', '#f43f5e', '#fda4af', '#e11d48'];
+    const colors = ["#fb7185", "#f43f5e", "#fda4af", "#e11d48"];
     return Array.from({ length: 14 }, (_, i) => ({
       id: i,
       left: ((i * 21.3 + 5) % 92) + 4,
@@ -30,19 +30,22 @@ const ValentineEffects = ({ reducedMotion = false }) => {
         delay: -((i * 2.1) % 12),
         drift: (i % 2 === 0 ? 1 : -1) * 18,
       })),
-    []
+    [],
   );
 
   return (
-    <div className="fixed inset-0 z-[15] overflow-hidden pointer-events-none" aria-hidden="true">
+    <div
+      className="fixed inset-0 z-[15] overflow-hidden pointer-events-none"
+      aria-hidden="true"
+    >
       {/* Soft Rose Ambient Vignette Corners */}
       <div
         className="absolute -top-24 -right-24 h-72 w-72 rounded-full blur-[90px] opacity-20"
-        style={{ background: '#f43f5e' }}
+        style={{ background: "#f43f5e" }}
       />
       <div
         className="absolute -bottom-24 -left-24 h-72 w-72 rounded-full blur-[90px] opacity-15"
-        style={{ background: '#fb7185' }}
+        style={{ background: "#fb7185" }}
       />
 
       {/* Glowing Particles */}
@@ -54,11 +57,11 @@ const ValentineEffects = ({ reducedMotion = false }) => {
             left: `${m.left}%`,
             width: `${m.size}px`,
             height: `${m.size}px`,
-            '--mote-duration': `${m.duration}s`,
-            '--mote-delay': `${m.delay}s`,
-            '--mote-drift': `${m.drift}px`,
-            '--mote-opacity': '0.35',
-            boxShadow: '0 0 10px rgba(251, 113, 133, 0.7)',
+            "--mote-duration": `${m.duration}s`,
+            "--mote-delay": `${m.delay}s`,
+            "--mote-drift": `${m.drift}px`,
+            "--mote-opacity": "0.35",
+            boxShadow: "0 0 10px rgba(251, 113, 133, 0.7)",
           }}
         />
       ))}
@@ -73,13 +76,13 @@ const ValentineEffects = ({ reducedMotion = false }) => {
             left: `${h.left}%`,
             width: `${h.size}px`,
             height: `${h.size}px`,
-            '--heart-duration': `${h.duration}s`,
-            '--heart-delay': `${h.delay}s`,
-            '--heart-sway': `${h.sway}px`,
-            '--heart-opacity': h.opacity,
+            "--heart-duration": `${h.duration}s`,
+            "--heart-delay": `${h.delay}s`,
+            "--heart-sway": `${h.sway}px`,
+            "--heart-opacity": h.opacity,
             filter: `drop-shadow(0 0 8px ${h.color})`,
           }}
-          fill={h.id % 3 === 0 ? h.color : 'none'}
+          fill={h.id % 3 === 0 ? h.color : "none"}
           fillOpacity={h.id % 3 === 0 ? 0.35 : 0}
         >
           <path

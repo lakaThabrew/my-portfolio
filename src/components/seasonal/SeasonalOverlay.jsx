@@ -1,16 +1,18 @@
-import React, { Suspense, lazy } from 'react';
+import React, { Suspense, lazy } from "react";
 
 // Lazy-load each seasonal theme so only the active occasion is downloaded
-const Snowfall = lazy(() => import('./Snowfall'));
-const ChristmasDecorations = lazy(() => import('./ChristmasDecorations'));
-const SnowmanCharacter = lazy(() => import('./SnowmanCharacter'));
-const SantaCharacter = lazy(() => import('./SantaCharacter'));
-const NewYearEffects = lazy(() => import('./NewYearEffects'));
-const ValentineEffects = lazy(() => import('./ValentineEffects'));
-const EasterEffects = lazy(() => import('./EasterEffects'));
-const SinhalaTamilNewYearEffects = lazy(() => import('./SinhalaTamilNewYearEffects'));
-const VesakEffects = lazy(() => import('./VesakEffects'));
-const HalloweenEffects = lazy(() => import('./HalloweenEffects'));
+const Snowfall = lazy(() => import("./Snowfall"));
+const ChristmasDecorations = lazy(() => import("./ChristmasDecorations"));
+const SnowmanCharacter = lazy(() => import("./SnowmanCharacter"));
+const SantaCharacter = lazy(() => import("./SantaCharacter"));
+const NewYearEffects = lazy(() => import("./NewYearEffects"));
+const ValentineEffects = lazy(() => import("./ValentineEffects"));
+const EasterEffects = lazy(() => import("./EasterEffects"));
+const SinhalaTamilNewYearEffects = lazy(
+  () => import("./SinhalaTamilNewYearEffects"),
+);
+const VesakEffects = lazy(() => import("./VesakEffects"));
+const HalloweenEffects = lazy(() => import("./HalloweenEffects"));
 
 /**
  * SeasonalOverlay
@@ -27,7 +29,7 @@ const SeasonalOverlay = ({ season, reducedMotion, onRequestGreeting }) => {
         data-seasonal-theme={season.id}
         aria-live="off"
       >
-        {season.id === 'christmas' && (
+        {season.id === "christmas" && (
           <>
             <Snowfall reducedMotion={reducedMotion} />
             <ChristmasDecorations reducedMotion={reducedMotion} />
@@ -39,27 +41,27 @@ const SeasonalOverlay = ({ season, reducedMotion, onRequestGreeting }) => {
           </>
         )}
 
-        {season.id === 'newyear' && (
+        {season.id === "newyear" && (
           <NewYearEffects reducedMotion={reducedMotion} />
         )}
 
-        {season.id === 'valentine' && (
+        {season.id === "valentine" && (
           <ValentineEffects reducedMotion={reducedMotion} />
         )}
 
-        {season.id === 'easter' && (
+        {season.id === "easter" && (
           <EasterEffects reducedMotion={reducedMotion} />
         )}
 
-        {season.id === 'sinhalaTamilNewYear' && (
+        {season.id === "sinhalaTamilNewYear" && (
           <SinhalaTamilNewYearEffects reducedMotion={reducedMotion} />
         )}
 
-        {season.id === 'vesak' && (
+        {season.id === "vesak" && (
           <VesakEffects reducedMotion={reducedMotion} />
         )}
 
-        {season.id === 'halloween' && (
+        {season.id === "halloween" && (
           <HalloweenEffects reducedMotion={reducedMotion} />
         )}
       </div>

@@ -74,7 +74,7 @@ jobs:
             }
 
             const title = `Weekly Repo Status ✨ - ${ymd}`;
-            
+
             // Format highly upbeat, matching the generative workflow's .md description!
             const body = [
               `# 🌟 Weekly Repo Status (${ymd}) 🌟`,

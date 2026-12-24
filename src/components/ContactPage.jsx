@@ -25,9 +25,9 @@ const ContactPage = ({
     visible: {
       opacity: 1,
       transition: {
-        staggerChildren: 0.1
-      }
-    }
+        staggerChildren: 0.1,
+      },
+    },
   };
 
   const itemVariants = {
@@ -35,8 +35,8 @@ const ContactPage = ({
     visible: {
       y: 0,
       opacity: 1,
-      transition: { duration: 0.5 }
-    }
+      transition: { duration: 0.5 },
+    },
   };
 
   return (
@@ -56,10 +56,14 @@ const ContactPage = ({
             <Mail size={24} className="text-brand-primary" />
           </div>
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-white mb-6">
-            Let's <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-primary to-brand-accent">Connect</span>
+            Let's{" "}
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-primary to-brand-accent">
+              Connect
+            </span>
           </h1>
           <p className="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto leading-relaxed">
-            Ready to bring your ideas to life? Let's discuss your next project and how we can work together.
+            Ready to bring your ideas to life? Let's discuss your next project
+            and how we can work together.
           </p>
         </motion.div>
 
@@ -88,8 +92,13 @@ const ContactPage = ({
                   <Mail size={24} />
                 </div>
                 <div>
-                  <h3 className="font-bold text-gray-900 dark:text-white text-lg">Email</h3>
-                  <a href={`mailto:${personalInfo.email}`} className="text-gray-600 dark:text-gray-400 hover:text-brand-primary dark:hover:text-brand-accent transition-colors">
+                  <h3 className="font-bold text-gray-900 dark:text-white text-lg">
+                    Email
+                  </h3>
+                  <a
+                    href={`mailto:${personalInfo.email}`}
+                    className="text-gray-600 dark:text-gray-400 hover:text-brand-primary dark:hover:text-brand-accent transition-colors"
+                  >
                     {personalInfo.email}
                   </a>
                 </div>
@@ -100,8 +109,13 @@ const ContactPage = ({
                   <Phone size={24} />
                 </div>
                 <div>
-                  <h3 className="font-bold text-gray-900 dark:text-white text-lg">Phone</h3>
-                  <a href={`tel:${personalInfo.phone}`} className="text-gray-600 dark:text-gray-400 hover:text-brand-primary dark:hover:text-brand-accent transition-colors">
+                  <h3 className="font-bold text-gray-900 dark:text-white text-lg">
+                    Phone
+                  </h3>
+                  <a
+                    href={`tel:${personalInfo.phone}`}
+                    className="text-gray-600 dark:text-gray-400 hover:text-brand-primary dark:hover:text-brand-accent transition-colors"
+                  >
                     {personalInfo.phone}
                   </a>
                 </div>
@@ -112,8 +126,15 @@ const ContactPage = ({
                   <FaWhatsapp size={24} />
                 </div>
                 <div>
-                  <h3 className="font-bold text-gray-900 dark:text-white text-lg">WhatsApp</h3>
-                  <a href={`https://wa.me/${personalInfo.whatsApp.replace(/[^0-9]/g, '')}`} target="_blank" rel="noreferrer" className="text-gray-600 dark:text-gray-400 hover:text-brand-primary dark:hover:text-brand-accent transition-colors">
+                  <h3 className="font-bold text-gray-900 dark:text-white text-lg">
+                    WhatsApp
+                  </h3>
+                  <a
+                    href={`https://wa.me/${personalInfo.whatsApp.replace(/[^0-9]/g, "")}`}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-gray-600 dark:text-gray-400 hover:text-brand-primary dark:hover:text-brand-accent transition-colors"
+                  >
                     {personalInfo.whatsApp}
                   </a>
                 </div>
@@ -124,7 +145,9 @@ const ContactPage = ({
                   <MapPin size={24} />
                 </div>
                 <div>
-                  <h3 className="font-bold text-gray-900 dark:text-white text-lg">Location</h3>
+                  <h3 className="font-bold text-gray-900 dark:text-white text-lg">
+                    Location
+                  </h3>
                   <p className="text-gray-600 dark:text-gray-400">
                     {personalInfo.location}
                   </p>
@@ -163,10 +186,15 @@ const ContactPage = ({
               {/* Glow Effect */}
               <div className="absolute top-0 right-0 w-32 h-32 bg-brand-accent/20 rounded-full blur-2xl -mr-16 -mt-16 pointer-events-none"></div>
 
-              <form onSubmit={handleContactSubmit} className="space-y-6 relative z-10">
+              <form
+                onSubmit={handleContactSubmit}
+                className="space-y-6 relative z-10"
+              >
                 <div className="grid md:grid-cols-2 gap-6">
                   <div>
-                    <label className="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2">First Name</label>
+                    <label className="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2">
+                      First Name
+                    </label>
                     <input
                       type="text"
                       value={contactFirstName}
@@ -177,7 +205,9 @@ const ContactPage = ({
                     />
                   </div>
                   <div>
-                    <label className="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2">Last Name</label>
+                    <label className="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2">
+                      Last Name
+                    </label>
                     <input
                       type="text"
                       value={contactLastName}
@@ -189,7 +219,9 @@ const ContactPage = ({
                 </div>
 
                 <div>
-                  <label className="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2">Email Address</label>
+                  <label className="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2">
+                    Email Address
+                  </label>
                   <input
                     type="email"
                     value={contactEmail}
@@ -201,7 +233,9 @@ const ContactPage = ({
                 </div>
 
                 <div>
-                  <label className="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2">Subject</label>
+                  <label className="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2">
+                    Subject
+                  </label>
                   <input
                     type="text"
                     value={contactSubject}
@@ -212,7 +246,9 @@ const ContactPage = ({
                 </div>
 
                 <div>
-                  <label className="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2">Message</label>
+                  <label className="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2">
+                    Message
+                  </label>
                   <textarea
                     rows={4}
                     value={contactMessage}
@@ -232,7 +268,12 @@ const ContactPage = ({
                     <div className="absolute inset-0 bg-gradient-to-r from-brand-primary to-brand-secondary opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                     <span className="relative z-10 flex items-center justify-center gap-2">
                       {isSending ? "Sending..." : "Send Message"}
-                      {!isSending && <Send size={18} className="group-hover:translate-x-1 transition-transform" />}
+                      {!isSending && (
+                        <Send
+                          size={18}
+                          className="group-hover:translate-x-1 transition-transform"
+                        />
+                      )}
                     </span>
                   </button>
                 </div>
