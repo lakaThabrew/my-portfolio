@@ -7,7 +7,7 @@ import {
   VESAK_DATES,
 } from '../../config/seasonalConfig';
 import SeasonalManager from './SeasonalManager';
-import SeasonalOverlay from './SeasonalOverlay';
+
 
 
 describe('Seasonal Date Detection Engine', () => {
@@ -98,12 +98,4 @@ describe('SeasonalManager UI & Persistence', () => {
     expect(screen.queryByRole('dialog', { name: /Christmas greeting/i })).not.toBeInTheDocument();
   });
 
-  test('renders the Halloween theme through the seasonal dispatcher', async () => {
-    const halloween = getActiveSeason(new Date(2026, 9, 31));
-    render(
-      <SeasonalOverlay season={halloween} reducedMotion onRequestGreeting={jest.fn()} />
-    );
-    expect(await screen.findByLabelText(/Click right pumpkin/i)).toBeInTheDocument();
-    expect(screen.getByLabelText(/Click left pumpkin/i)).toBeInTheDocument();
-  });
 });

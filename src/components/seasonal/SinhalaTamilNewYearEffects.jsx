@@ -5,7 +5,11 @@ import React, { useMemo } from 'react';
  * Culturally respectful, elegant golden motifs inspired by traditional
  * kolam/rabana geometry, subtle golden particles, and a glowing oil lamp (pahana).
  */
-const SinhalaTamilNewYearEffects = ({ reducedMotion = false }) => {
+const SinhalaTamilNewYearEffects = (
+  {
+    reducedMotion = false
+  }
+) => {
   const goldMotes = useMemo(
     () =>
       Array.from({ length: 16 }, (_, i) => ({
