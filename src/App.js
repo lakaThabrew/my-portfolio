@@ -17,6 +17,7 @@ import Footer from './components/Footer.jsx';
 import BlogPage from './components/BlogPage.jsx';
 import GlobalBackground from './components/GlobalBackground.jsx';
 import LoadingState from './components/ui/loading-state.jsx';
+import SeasonalManager from './components/seasonal/SeasonalManager.jsx';
 
 // Import data from data files
 import {
@@ -326,6 +327,7 @@ const Portfolio = () => {
   return (
     <>
       <GlobalBackground isDarkMode={isDarkMode} />
+      <SeasonalManager />
       <Footer
         personalInfo={personalInfo}
         currentPage={currentPage}
