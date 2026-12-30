@@ -143,11 +143,15 @@ const Portfolio = () => {
           const data = await res.json();
           if (data && data.error) errorText = data.error;
         } catch (e) { }
-        console.error('Contact submit error:', res.status, errorText);
+        if (process.env.NODE_ENV !== 'production') {
+          console.error('Contact submit error:', res.status, errorText);
+        }
         setContactStatus('error');
       }
     } catch (err) {
-      console.error('Contact submit exception:', err);
+      if (process.env.NODE_ENV !== 'production') {
+        console.error('Contact submit exception:', err);
+      }
       setContactStatus('error');
     } finally {
       setIsSending(false);
@@ -181,6 +185,7 @@ const Portfolio = () => {
   const handleDownloadCV = () => {
     const link = document.createElement("a");
     link.href = "https://drive.google.com/uc?export=download&id=1ql2fLVlaKX9Tcxd_qdaJRac3Sk09L2FN";
+    link.rel = "noopener noreferrer";
     link.setAttribute("download", "My_CV.pdf");
     document.body.appendChild(link);
     link.click();
@@ -190,7 +195,8 @@ const Portfolio = () => {
   const handleViewCV = () => {
     window.open(
       "https://drive.google.com/file/d/1ql2fLVlaKX9Tcxd_qdaJRac3Sk09L2FN/view?usp=sharing",
-      "_blank"
+      "_blank",
+      "noopener,noreferrer"
     );
   };
 
