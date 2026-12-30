@@ -175,7 +175,7 @@ const ExperiencePage = ({
                           <a
                             href={pub.link}
                             target="_blank"
-                            rel="noreferrer"
+                            rel="noopener noreferrer"
                             className="px-3 py-1.5 bg-brand-primary/10 text-brand-primary hover:bg-brand-primary hover:text-white transition-colors text-[11px] font-bold rounded-md uppercase tracking-wider cursor-pointer"
                           >
                             {pub.status}

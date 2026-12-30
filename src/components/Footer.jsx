@@ -169,7 +169,7 @@ const Footer = ({
                     key={idx}
                     href={social.href}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="noopener noreferrer"
                     className="aspect-square rounded-xl bg-white/5 border border-white/5 hover:border-brand-primary/50 hover:bg-brand-primary/10 text-gray-400 hover:text-brand-primary flex items-center justify-center transition-all duration-300 hover:scale-110 shadow-lg hover:shadow-brand-primary/20"
                     title={social.label}
                   >

@@ -132,7 +132,7 @@ const ContactPage = ({
                   <a
                     href={`https://wa.me/${personalInfo.whatsApp.replace(/[^0-9]/g, "")}`}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="noopener noreferrer"
                     className="text-gray-600 dark:text-gray-400 hover:text-brand-primary dark:hover:text-brand-accent transition-colors"
                   >
                     {personalInfo.whatsApp}
@@ -170,7 +170,7 @@ const ContactPage = ({
                     key={idx}
                     href={social.href}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="noopener noreferrer"
                     className="w-12 h-12 flex items-center justify-center rounded-xl bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 hover:bg-brand-primary hover:text-white dark:hover:bg-brand-primary dark:hover:text-white transition-all duration-300 hover:-translate-y-1 shadow-sm hover:shadow-lg"
                   >
                     <social.icon size={22} />
@@ -200,6 +200,8 @@ const ContactPage = ({
                       value={contactFirstName}
                       onChange={(e) => setContactFirstName(e.target.value)}
                       required
+                      maxLength={100}
+                      autoComplete="given-name"
                       className="w-full px-4 py-3 bg-gray-50 dark:bg-gray-800/50 border border-gray-200 dark:border-gray-700 rounded-xl focus:ring-2 focus:ring-brand-primary focus:border-transparent outline-none transition-all"
                       placeholder="John"
                     />
@@ -212,6 +214,8 @@ const ContactPage = ({
                       type="text"
                       value={contactLastName}
                       onChange={(e) => setContactLastName(e.target.value)}
+                      maxLength={100}
+                      autoComplete="family-name"
                       className="w-full px-4 py-3 bg-gray-50 dark:bg-gray-800/50 border border-gray-200 dark:border-gray-700 rounded-xl focus:ring-2 focus:ring-brand-primary focus:border-transparent outline-none transition-all"
                       placeholder="Doe"
                     />
@@ -227,6 +231,8 @@ const ContactPage = ({
                     value={contactEmail}
                     onChange={(e) => setContactEmail(e.target.value)}
                     required
+                    maxLength={254}
+                    autoComplete="email"
                     className="w-full px-4 py-3 bg-gray-50 dark:bg-gray-800/50 border border-gray-200 dark:border-gray-700 rounded-xl focus:ring-2 focus:ring-brand-primary focus:border-transparent outline-none transition-all"
                     placeholder="john@example.com"
                   />
@@ -240,6 +246,7 @@ const ContactPage = ({
                     type="text"
                     value={contactSubject}
                     onChange={(e) => setContactSubject(e.target.value)}
+                    maxLength={200}
                     className="w-full px-4 py-3 bg-gray-50 dark:bg-gray-800/50 border border-gray-200 dark:border-gray-700 rounded-xl focus:ring-2 focus:ring-brand-primary focus:border-transparent outline-none transition-all"
                     placeholder="Project Inquiry"
                   />
@@ -254,6 +261,7 @@ const ContactPage = ({
                     value={contactMessage}
                     onChange={(e) => setContactMessage(e.target.value)}
                     required
+                    maxLength={5000}
                     className="w-full px-4 py-3 bg-gray-50 dark:bg-gray-800/50 border border-gray-200 dark:border-gray-700 rounded-xl focus:ring-2 focus:ring-brand-primary focus:border-transparent outline-none transition-all resize-none"
                     placeholder="Tell me about your project..."
                   />

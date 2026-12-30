@@ -367,7 +367,7 @@ const HomePage = ({
                 key={item.label}
                 href={item.href}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 aria-label={item.label}
                 className="p-3 rounded-full backdrop-blur-sm transition-all hover:scale-110 shadow-sm
                   bg-white/70 dark:bg-white/10
