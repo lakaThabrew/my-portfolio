@@ -35,11 +35,24 @@ const BlogPage = () => {
     return text.length > 150 ? text.substring(0, 150) + "..." : text;
   };
 
+  const sanitizeHttpUrl = (rawUrl) => {
+    if (!rawUrl || typeof rawUrl !== "string") return null;
+    try {
+      const parsed = new URL(rawUrl, window.location.origin);
+      if (parsed.protocol === "https:" || parsed.protocol === "http:") {
+        return parsed.href;
+      }
+      return null;
+    } catch {
+      return null;
+    }
+  };
+
   const extractImage = (htmlContent) => {
     if (!htmlContent) return null;
     const doc = new DOMParser().parseFromString(htmlContent, "text/html");
     const imgElement = doc.querySelector("img");
-    return imgElement ? imgElement.src : null;
+    return imgElement ? sanitizeHttpUrl(imgElement.getAttribute("src")) : null;
   };
 
   return (
@@ -87,7 +100,7 @@ const BlogPage = () => {
                     loading="lazy"
                     decoding="async"
                     src={
-                      post.thumbnail ||
+                      sanitizeHttpUrl(post.thumbnail) ||
                       extractImage(post.content) ||
                       extractImage(post.description) ||
                       "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=2070&auto=format&fit=crop"
@@ -124,7 +137,7 @@ const BlogPage = () => {
                     </div>
 
                     <a
-                      href={post.link}
+                      href={sanitizeHttpUrl(post.link) || "#"}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center justify-center w-full px-4 py-2 bg-brand-primary/10 hover:bg-brand-primary text-brand-primary hover:text-white dark:bg-brand-accent/10 dark:hover:bg-brand-accent dark:text-brand-accent dark:hover:text-white rounded-lg transition-colors font-medium text-sm gap-2"

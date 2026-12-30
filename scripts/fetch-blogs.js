@@ -30,12 +30,24 @@ function cleanHtml(html = "") {
     .trim();
 }
 
+function sanitizeUrl(url = "") {
+  if (!url || typeof url !== "string") return "";
+  try {
+    const parsed = new URL(url);
+    return parsed.protocol === "https:" || parsed.protocol === "http:"
+      ? parsed.href
+      : "";
+  } catch {
+    return "";
+  }
+}
+
 function extractThumbnail(content = "") {
   const match = content.match(
     /<img[^>]+src=["']([^"']+)["']/i
   );
 
-  return match ? match[1] : "";
+  return match ? sanitizeUrl(match[1]) : "";
 }
 
 function getPostKey(post) {
@@ -67,10 +79,10 @@ async function fetchBlogs() {
 
     const fetchedBlogs = feed.items.map((item) => ({
       title: (item.title || "").trim(),
-      link: item.link || "",
+      link: sanitizeUrl(item.link || ""),
       pubDate: item.pubDate || "",
       author: item.creator || mediumUsername,
-      guid: item.guid || item.link || "",
+      guid: item.guid || sanitizeUrl(item.link || ""),
       thumbnail: extractThumbnail(item['content:encoded'] || ""),
       categories: item.categories || [],
       description: cleanHtml(
